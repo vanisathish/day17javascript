@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      /* task 17 */
+      .card {
+    width: 200px;
+    padding: 15px;
+    margin: 10px;
+    display: inline-block;
+    background: #f2f2f2;
+    border-radius: 8px;
+    text-align: center;
+}
+/*task 27 */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.gallery img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+    </style>
+</head>
+<body>
+    <h1>Task 1:1.Convert a JavaScript object to a JSON string using JSON.stringify(). </h1>
+    <script>
+    // JavaScript object
+    var person = {
+        name: "John",
+        age: 25,
+        city: "New York"
+    };
+
+    // Convert object to JSON string
+    var jsonString = JSON.stringify(person);
+
+    document.write("JavaScript Object: " + JSON.stringify(person) + "<br><br>");
+    document.write("JSON String: " + jsonString);
+</script><hr>
+
+<h1>Task 2:Convert a JSON string back to a JavaScript object using JSON.parse().</h1>
+<script>
+var jsonStr = '{"name":"John","age":25,"city":"New York"}';
+
+    // Convert JSON string to JavaScript object
+    var obj = JSON.parse(jsonStr);
+
+    document.write("JSON String: " + jsonStr + "<br><br>");
+    document.write("Converted JavaScript Object:<br>");
+    document.write("Name: " + obj.name + "<br>");
+    document.write("Age: " + obj.age + "<br>");
+    document.write("City: " + obj.city);
+</script><hr>
+
+
+<!--<h1>Task 3:.Create a JSON file (data.json) and fetch it using JavaScript.</h1>
+<script>
+
+fetch("data.json")
+        .then(response => response.json())
+        .then(data => {
+            document.write("Name: " + data.name + "<br>");
+            document.write("Age: " + data.age + "<br>");
+            document.write("Course: " + data.course);
+        })
+        .catch(error => {
+            document.write("Error loading JSON file: " + error);
+        });
+        </script><hr>-->
+
+ <h1>Task 4:Store an array of objects in LocalStorage as JSON and retrieve it. </h1>  
+ <script>
+    const students = [
+  { name: "Alice", age: 20 },
+  { name: "Bob", age: 22 },
+  { name: "Charlie", age: 23 }
+];
+
+// Convert to JSON and store
+localStorage.setItem("students", JSON.stringify(students));
+
+const storedData = localStorage.getItem("students");
+
+if (storedData) {
+    const studentsArray = JSON.parse(storedData);
+    console.log(studentsArray);
+}
+ </script>  <hr>
+ 
+ <h1>Task 5:Fetch JSON data from an API and display it in a table.</h1>
+ <table  id="dataTable">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Username</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<script src="script.js"></script>
+ <script>
+    fetch("https://jsonplaceholder.typicode.com/users")
+  .then(response => response.json())
+  .then(data => {
+    const tableBody = document.querySelector("#dataTable tbody");
+
+    data.forEach(user => {
+      const row = `
+        <tr>
+          <td>${user.id}</td>
+          <td>${user.name}</td>
+          <td>${user.username}</td>
+          <td>${user.email}</td>
+        </tr>
+      `;
+     
+    });
+  })
+   .catch(error => console.error("Error fetching data:", error));
+ </script><hr>
+
+ <h1>task 6:Modify a JSON object inside an array and update it.  </h1>
+ <script>
+ 
+// JSON array
+let users = [
+    { id: 1, name: "Alice", age: 20 },
+    { id: 2, name: "Bob", age: 25 },
+    { id: 3, name: "Charlie", age: 30 }
+];
+
+// Modify object with id = 2
+let user = users.find(u => u.id === 2);
+
+if (user) {
+    user.age = 26;          // update age
+    user.name = "Bobby";    // update name
+}
+
+// Print updated array using document.write
+document.write("<h3>Updated JSON Array:</h3>");
+document.write(JSON.stringify(users));
+</script>
+
+<h1>Task 7:Filter JSON data to display only objects matching a specific condition.  </h1>
+
+<script>
+// JSON array
+let products2 = [
+    { id: 1, name: "Laptop", price: 800 },
+    { id: 2, name: "Mouse", price: 20 },
+    { id: 3, name: "Keyboard", price: 50 },
+    { id: 4, name: "Monitor", price: 150 }
+];
+
+// Filter only products with price > 100
+let result = products.filter(p => p.price > 100);
+
+// Display result using document.write
+document.write("<h3>Filtered Products (price > 100):</h3>");
+document.write(JSON.stringify(result));
+</script><hr>
+
+<h1>Task 8:Sort an array of objects stored in JSON by a specific property (e.g., price, age). </h1>
+<script>
+// JSON array
+let products = [
+    { id: 1, name: "Laptop", price: 800 },
+    { id: 2, name: "Mouse", price: 20 },
+    { id: 3, name: "Keyboard", price: 50 },
+    { id: 4, name: "Monitor", price: 150 }
+];
+
+// Sort by price (ascending)
+products.sort((a, b) => a.price - b.price);
+
+// Display sorted JSON
+document.write("<h3>Sorted by Price (Ascending):</h3>");
+document.write(JSON.stringify(products));
+</script><hr>
+
+
+<h1>Task 9:Find an object inside a JSON array based on a property value.  </h1>
+<script>
+let products1 = [
+    { id: 1, name: "Laptop", price: 800 },
+    { id: 2, name: "Mouse", price: 20 },
+    { id: 3, name: "Keyboard", price: 50 }
+];
+
+// Find object with id = 2
+let result1 = products1.find(item => item.id === 2);
+
+// Display result
+document.write("<h3>Found Object:</h3>");
+document.write(JSON.stringify(result1));
+</script><hr>
+
+<h1>Task 10:Create a function that adds new objects to an existing JSON file.  </h1>
+<script>
+// Simulated JSON file (array of objects)
+let users1 = [
+    { id: 1, name: "Alice", age: 25 },
+    { id: 2, name: "Bob", age: 30 }
+];
+
+// Function to add a new object
+function addUser(id, name, age) {
+    let newUser = {
+        id: id,
+        name: name,
+        age: age
+    };
+
+    users1.push(newUser);  // Add to JSON array
+
+    document.write("New object added:<br>");
+    document.write(JSON.stringify(newUser) + "<br><br>");
+
+    document.write("Updated JSON:<br>");
+    document.write(JSON.stringify(users1));
+}
+
+// Add a new user
+addUser(3, "Charlie", 22);
+</script><hr>
+
+<h1>Task 11:Remove a specific object from an array inside a JSON file.  </h1>
+<script>
+// JSON array
+let data = [
+    { name: "Alice", age: 20 },
+    { name: "Bob", age: 25 }
+];
+
+// Add a new object
+data.push({ name: "Charlie", age: 30 });
+
+// Print result
+document.write(JSON.stringify(data));
+</script><hr>
+
+<h1>Task 12:Fetch data from a JSON file and display it in a dropdown list.  </h1>
+<select id="myList"></select>
+
+<script>
+fetch("data.json")
+  .then(res => res.json())
+  .then(items => {
+    items.forEach(item => {
+      document.getElementById("myList").innerHTML += `<option>${item}</option>`;
+    });
+  });
+</script><hr>
+
+
+<h1>Task 13:Fetch data from an API using fetch() and handle errors gracefully using .catch().</h1>
+<script>
+fetch("https://jsonplaceholder.typicode.com/users")
+  .then(response => response.json())
+  .then(data => {
+      console.log("API Data:", data);   // display data
+  })
+  .catch(error => {
+      console.log("Error fetching data:", error); // handle errors
+  });
+</script><hr>
+
+<h1>Task 14:Convert a nested JavaScript object into a JSON string using JSON.stringify().</h1>
+<script>
+let person = {
+    name: "John",
+    age: 30,
+    address: {
+        city: "New York",
+        zip: 10001
+    }
+};
+
+let jsonString = JSON.stringify(person);
+
+document.write(jsonString);
+</script><hr>
+
+<h1>Task 15:.Parse a JSON string that contains an array of objects and log each object.</h1>
+<script>
+let jsonString = `
+[
+    {"name": "Alice", "age": 22},
+    {"name": "Bob", "age": 25},
+    {"name": "Charlie", "age": 28}
+]
+`;
+
+let data1 = JSON.parse(jsonString);  // convert to JS array
+
+data.forEach(obj => {
+    console.log(obj);   // log each object
+});
+</script>
+<h1>Task 16:Fetch a list of users from an API and display only those with a specific role.</h1>
+<div id="result"></div>
+
+<script>
+fetch("https://jsonplaceholder.typicode.com/users")
+  .then(res => res.json())
+  .then(users => {
+      // Example: show users whose username starts with "A"
+      // (Because this API does not have a "role" field)
+      let filtered = users.filter(u => u.username.startsWith("A"));
+
+      filtered.forEach(user => {
+          document.getElementById("result").innerHTML += user.username + "<br>";
+      });
+  })
+  .catch(err => console.log("Error:", err));
+</script><hr>
+
+
+<h1>Task 17:.Store a JSON object in LocalStorage and retrieve it after page refresh.</h1>
+<script>
+// JSON object
+let user2 = {
+    name: "Alice",
+    age: 25
+};
+
+// Store it in localStorage
+localStorage.setItem("userData", JSON.stringify(user2));
+
+// Retrieve it
+let storedUser = JSON.parse(localStorage.getItem("userData"));
+
+// Display on page
+document.write("Name: " + storedUser.name + "<br>");
+document.write("Age: " + storedUser.age);
+</script><hr>
+
+<h1>Task 18:Use fetch() with async/await to retrieve data from a public API and display it.</h1>
+<div id="output"></div>
+
+<script>
+async function loadData() {
+    try {
+        let response = await fetch("https://jsonplaceholder.typicode.com/posts");
+        let data = await response.json();
+
+        // Display first 5 items
+        data.slice(0, 5).forEach(item => {
+            document.getElementById("output").innerHTML +=
+                `<p><b>${item.title}</b><br>${item.body}</p>`;
+        });
+
+    } catch (error) {
+        document.getElementById("output").innerHTML = "Error loading data.";
+        console.log("Fetch error:", error);
+    }
+}
+
+loadData();
+</script><hr>
+
+<h1>Task 19:Fetch weather data for multiple cities and display them in separate cards.</h1>
+<div id="weather"></div>
+
+<script>
+const cities = ["London", "Paris", "Tokyo"];
+const API_KEY = "YOUR_API_KEY"; // ← Replace with your key
+
+async function loadWeather() {
+    for (let city of cities) {
+        try {
+            let response = await fetch(
+                `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${API_KEY}&units=metric`
+            );
+            let data = await response.json();
+
+            // Create card
+            document.getElementById("weather").innerHTML += `
+                <div class="card">
+                    <h3>${data.name}</h3>
+                    <p>Temp: ${data.main.temp} °C</p>
+                    <p>Weather: ${data.weather[0].description}</p>
+                </div>
+            `;
+        } catch (error) {
+            console.log("Error fetching weather:", error);
+        }
+    }
+}
+
+loadWeather();
+</script>
+
+<h1>Task 20:Implement pagination (next/prev) while fetching large JSON datasets.</h1>
+<div id="output"></div>
+<button onclick="prevPage()">Prev</button>
+<button onclick="nextPage()">Next</button>
+
+<script>
+// Simulated large JSON dataset (20 items)
+let data = [];
+for (let i = 1; i <= 20; i++) {
+    data.push({ id: i, name: "Item " + i });
+}
+
+// Pagination settings
+let currentPage = 1;
+let itemsPerPage = 5;
+
+function displayPage() {
+    let start = (currentPage - 1) * itemsPerPage;
+    let end = start + itemsPerPage;
+
+    let pageData = data.slice(start, end);
+
+    document.getElementById("output").innerHTML = "";
+
+    pageData.forEach(item => {
+        document.getElementById("output").innerHTML += item.name + "<br>";
+    });
+}
+
+function nextPage() {
+    if (currentPage * itemsPerPage < data.length) {
+        currentPage++;
+        displayPage();
+    }
+}
+
+function prevPage() {
+    if (currentPage > 1) {
+        currentPage--;
+        displayPage();
+    }
+}
+
+// Load first page
+displayPage();
+</script><hr>
+
+<h1>Task 21:Fetch a random joke from an API and show it on the page.  </h1>
+<h2>Random Joke:</h2>
+<p id="joke">Loading...</p>
+
+<script>
+function loadJoke() {
+    fetch("https://official-joke-api.appspot.com/random_joke")
+        .then(res => res.json())
+        .then(data => {
+            document.getElementById("joke").innerHTML =
+                data.setup + "<br><b>" + data.punchline + "</b>";
+        })
+        .catch(err => {
+            document.getElementById("joke").innerHTML = "Error loading joke.";
+            console.log(err);
+        });
+}
+
+loadJoke();
+</script><hr>
+
+
+<h1>Task 22:Fetch posts from an API and display them in a list.  </h1>
+<h2>Posts</h2>
+<ul id="postList"></ul>
+
+<script>
+fetch("https://jsonplaceholder.typicode.com/posts")
+    .then(response => response.json())
+    .then(posts => {
+        posts.slice(0, 10).forEach(post => {  // show only first 10
+            document.getElementById("postList").innerHTML +=
+                `<li><b>${post.title}</b><br>${post.body}</li><br>`;
+        });
+    })
+    .catch(error => console.log("Fetch Error:", error));
+</script><hr>
+
+<h1>Task 23:Use Fetch API to submit a form to an API.  </h1>
+<form id="myForm">
+  <input type="text" id="title" placeholder="Enter title"><br><br>
+  <textarea id="body" placeholder="Enter message"></textarea><br><br>
+  <button type="submit">Submit</button>
+</form>
+
+<p id="result"></p>
+
+<script>
+document.getElementById("myForm").addEventListener("submit", function(e) {
+    e.preventDefault(); // stop page reload
+
+    let data = {
+        title: document.getElementById("title").value,
+        body: document.getElementById("body").value,
+        userId: 1
+    };
+
+    fetch("https://jsonplaceholder.typicode.com/posts", {
+        method: "POST",
+        headers: { "Content-type": "application/json" },
+        body: JSON.stringify(data)
+    })
+    .then(res => res.json())
+    .then(response => {
+        document.getElementById("result").innerHTML =
+            "Form submitted successfully!<br>" +
+            JSON.stringify(response);
+    })
+    .catch(error => {
+        document.getElementById("result").innerHTML = "Submission failed.";
+        console.log(error);
+    });
+});
+</script><hr>
+
+<h1>Task 24:Fetch real-time weather data using an API.  </h1>
+<input type="text" id="city" placeholder="Enter city">
+<button onclick="getWeather()">Get Weather</button>
+
+<h3 id="result"></h3>
+
+<script>
+async function getWeather() {
+    let city = document.getElementById("city").value;
+    const API_KEY = "YOUR_API_KEY"; // ← Replace with your key
+
+    try {
+        let response = await fetch(
+            `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${API_KEY}&units=metric`
+        );
+
+        let data = await response.json();
+
+        document.getElementById("result").innerHTML =
+            `City: ${data.name} <br>
+             Temp: ${data.main.temp} °C <br>
+             Weather: ${data.weather[0].description}`;
+    }
+    catch (error) {
+        document.getElementById("result").innerHTML = "Error fetching weather.";
+        console.log(error);
+    }
+}
+</script><hr>
+
+<h1>Task 25:Fetch and display GitHub user profiles.  </h1>
+<input type="text" id="username" placeholder="Enter GitHub username">
+<button onclick="getUser()">Get Profile</button>
+
+<div id="profile"></div>
+
+<script>
+function getUser() {
+    let user = document.getElementById("username").value;
+
+    fetch(`https://api.github.com/users/${user}`)
+        .then(res => res.json())
+        .then(data => {
+            document.getElementById("profile").innerHTML = `
+                <img src="${data.avatar_url}" width="120" style="border-radius:50%"><br><br>
+                <b>Name:</b> ${data.name} <br>
+                <b>Username:</b> ${data.login} <br>
+                <b>Followers:</b> ${data.followers} <br>
+                <b>Following:</b> ${data.following} <br>
+                <b>Public Repos:</b> ${data.public_repos} <br>
+            `;
+        })
+        .catch(err => {
+            document.getElementById("profile").innerHTML = "User not found.";
+            console.log(err);
+        });
+}
+</script><hr>
+
+<h1>Task 26:Create an image gallery using the Fetch API. </h1>
+<h2>Image Gallery</h2>
+<div class="gallery" id="gallery"></div>
+
+<script>
+fetch("https://jsonplaceholder.typicode.com/photos")
+    .then(res => res.json())
+    .then(images => {
+        let firstImages = images.slice(0, 12); // show only 12
+
+        firstImages.forEach(img => {
+            document.getElementById("gallery").innerHTML += `
+                <img src="${img.thumbnailUrl}" alt="photo">
+            `;
+        });
+    })
+    .catch(err => console.log("Error loading images:", err));
+</script><hr>
+
+<h1>Task 27:Implement pagination using Fetch API.</h1>
+<h2>Post List</h2>
+<div id="posts"></div>
+
+<button onclick="prevPage()">Prev</button>
+<button onclick="nextPage()">Next</button>
+
+<script>
+let currentPage = 1;
+
+function loadPosts(page) {
+    fetch(`https://jsonplaceholder.typicode.com/posts?_limit=5&_page=${page}`)
+        .then(res => res.json())
+        .then(data => {
+            let output = "";
+            data.forEach(post => {
+                output += `<p><b>${post.title}</b><br>${post.body}</p>`;
+            });
+            document.getElementById("posts").innerHTML = output;
+        })
+        .catch(err => console.log("Error:", err));
+}
+
+function nextPage() {
+    currentPage++;
+    loadPosts(currentPage);
+}
+
+function prevPage() {
+    if (currentPage > 1) {
+        currentPage--;
+        loadPosts(currentPage);
+    }
+}
+
+// Load first page
+loadPosts(currentPage);
+</script><hr>
+
+<h1>Task 28:Use AJAX to fetch and display comments dynamically.  </h1>
+<h2>Comments</h2>
+<button onclick="loadComments()">Load Comments</button>
+
+<div id="comments"></div>
+
+<script>
+function loadComments() {
+    let xhr = new XMLHttpRequest();
+    xhr.open("GET", "https://jsonplaceholder.typicode.com/comments?_limit=5", true);
+
+    xhr.onload = function () {
+        if (this.status === 200) {
+            let data = JSON.parse(this.responseText);
+            let output = "";
+
+            data.forEach(comment => {
+                output += `<p><b>${comment.name}</b><br>${comment.body}</p>`;
+            });
+
+            document.getElementById("comments").innerHTML = output;
+        }
+    };
+
+    xhr.onerror = function () {
+        console.log("Request error");
+    };
+
+    xhr.send();
+}
+</script><hr>
+<h1>Task 29:.Fetch and display currency exchange rates.</h1>
+<h2>Currency Exchange Rates (USD Base)</h2>
+<button onclick="loadRates()">Load Rates</button>
+
+<ul id="rates"></ul>
+
+<script>
+function loadRates() {
+    fetch("https://api.exchangerate-api.com/v4/latest/USD")
+        .then(response => response.json())
+        .then(data => {
+            let output = "";
+            const rates = data.rates;
+
+            for (let currency in rates) {
+                output += `<li><b>${currency}:</b> ${rates[currency]}</li>`;
+            }
+
+            document.getElementById("rates").innerHTML = output;
+        })
+        .catch(error => {
+            console.log("Error fetching rates:", error);
+        });
+}
+</script>
+<h1>Task 30:Load data from an API when a button is clicked. </h1>
+<h2>Load API Data on Button Click</h2>
+
+<button onclick="loadData()">Load Users</button>
+
+<div id="output"></div>
+
+<script>
+function loadData() {
+    fetch("https://jsonplaceholder.typicode.com/users")
+        .then(response => response.json())
+        .then(data => {
+            let html = "<h3>User List:</h3>";
+            
+            data.forEach(user => {
+                html += `<p><b>${user.name}</b> — ${user.email}</p>`;
+            });
+
+            document.getElementById("output").innerHTML = html;
+        })
+        .catch(err => {
+            document.getElementById("output").innerHTML = "Error loading data.";
+            console.log(err);
+        });
+}
+</script>
+<h1>Task 31:Handle API errors gracefully.  </h1>
+<h2>API Error Handling Example</h2>
+
+<button onclick="loadData()">Fetch Data</button>
+
+<div id="result"></div>
+
+<script>
+async function loadData() {
+    const result = document.getElementById("result");
+    result.innerHTML = "Loading...";
+
+    try {
+        let response = await fetch("https://jsonplaceholder.typicode.com/INVALID-ENDPOINT");
+
+        // Handle non-200 errors
+        if (!response.ok) {
+            throw new Error(`Server Error: ${response.status}`);
+        }
+
+        let data = await response.json();
+
+        result.innerHTML = `<p>Data Loaded Successfully!</p>`;
+        console.log(data);
+
+    } catch (error) {
+        // Handle network or server errors
+        result.innerHTML = `<p style="color:red;">❌ Error: ${error.message}</p>`;
+        console.error("API Error:", error);
+    }
+}
+</script><hr>
+
+<h1>Task 32:Implement search functionality using Fetch API.</h1>
+<h2>Search Users</h2>
+
+<input type="text" id="searchBox" placeholder="Type a name..." onkeyup="searchUser()">
+
+<div id="results"></div>
+
+<script>
+async function searchUser() {
+    let query = document.getElementById("searchBox").value.toLowerCase();
+    let resultsDiv = document.getElementById("results");
+
+    if (query.length === 0) {
+        resultsDiv.innerHTML = "";
+        return;
+    }
+
+    try {
+        let response = await fetch("https://jsonplaceholder.typicode.com/users");
+        let users = await response.json();
+
+        // Filter based on name match
+        let filtered = users.filter(user =>
+            user.name.toLowerCase().includes(query)
+        );
+
+        // Display results
+        resultsDiv.innerHTML = filtered.length
+            ? filtered.map(u => `<p><b>${u.name}</b> - ${u.email}</p>`).join("")
+            : `<p>No results found</p>`;
+
+    } catch (error) {
+        resultsDiv.innerHTML = `<p style="color:red;">Error fetching data</p>`;
+        console.error(error);
+    }
+}
+</script><hr>
+
+<h1>Task 33:Use Fetch API to get a list of users from an API and display in a table.</h1>
+<h2>User List</h2>
+
+<button onclick="loadUsers()">Load Users</button>
+
+<table border="1" cellpadding="8" style="margin-top:10px; border-collapse: collapse;">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+    <tbody id="userTable"></tbody>
+</table>
+
+<script>
+async function loadUsers() {
+    try {
+        let response = await fetch("https://jsonplaceholder.typicode.com/users");
+
+        if (!response.ok) {
+            throw new Error("Failed to fetch users");
+        }
+
+        let users = await response.json();
+        let output = "";
+
+        users.forEach(user => {
+            output += `
+                <tr>
+                    <td>${user.id}</td>
+                    <td>${user.name}</td>
+                    <td>${user.email}</td>
+                </tr>`;
+        });
+
+        document.getElementById("userTable").innerHTML = output;
+
+    } catch (error) {
+        console.error(error);
+        document.getElementById("userTable").innerHTML =
+            "<tr><td colspan='3' style='color:red;'>Error loading users</td></tr>";
+    }
+}
+</script><hr>
+
+<h1>Task 34:</h1>
+<h2>Select a Country</h2>
+
+<select id="countrySelect">
+    <option>Loading...</option>
+</select>
+
+<script>
+async function loadCountries() {
+    try {
+        let response = await fetch("https://restcountries.com/v3.1/all");
+
+        if (!response.ok) {
+            throw new Error("Failed to load countries");
+        }
+
+        let countries = await response.json();
+
+        // Sort countries by name
+        countries.sort((a, b) =>
+            a.name.common.localeCompare(b.name.common)
+        );
+
+        let options = "<option value=''>-- Select Country --</option>";
+
+        countries.forEach(country => {
+            options += `<option value="${country.cca2}">${country.name.common}</option>`;
+        });
+
+        document.getElementById("countrySelect").innerHTML = options;
+
+    } catch (error) {
+        console.error(error);
+        document.getElementById("countrySelect").innerHTML =
+            "<option>Error loading countries</option>";
+    }
+}
+
+// Load countries on page load
+loadCountries();
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Task 1:Create variables using var, let, and const to store your name and print a greeting</h1>
+    <script>
+        var firstName = "John";     
+let lastName = "Doe";       
+const title = "Mr.";      
+
+document.write("Hello, " + title + " " + firstName + " " + lastName + "!");
+    </script><hr>
+
+<h1>Task 2:Create variables of different types and log their types using typeof</h1>
+<script>
+
+// Variables of different types
+var myString = "Hello";           
+let myNumber = 25;                
+const myBoolean = true;           
+var myArray = [1, 2, 3];          
+let myObject = { a: 1 };          
+const myNull = null;              
+let myUndefined;                  
+let myFunction = function() {}; 
+
+// Print types using document.write
+document.write("myString: " + typeof myString + "<br>");
+document.write("myNumber: " + typeof myNumber + "<br>");
+document.write("myBoolean: " + typeof myBoolean + "<br>");
+document.write("myArray: " + typeof myArray + "<br>");
+document.write("myObject: " + typeof myObject + "<br>");
+document.write("myNull: " + typeof myNull + "<br>");
+document.write("myUndefined: " + typeof myUndefined + "<br>");
+document.write("myFunction: " + typeof myFunction + "<br>");
+</script><hr>
+<h1>Task 3:Create variables for two numbers and perform all basic arithmetic operations</h1>
+<script>
+
+var num1 = 10;
+var num2 = 5;
+
+// Basic arithmetic operations
+document.write("Addition: " + (num1 + num2) + "<br>");
+document.write("Subtraction: " + (num1 - num2) + "<br>");
+document.write("Multiplication: " + (num1 * num2) + "<br>");
+document.write("Division: " + (num1 / num2) + "<br>");
+document.write("Modulus: " + (num1 % num2) + "<br>");
+document.write("Exponent: " + (num1 ** num2) + "<br>");
+</script><hr>
+
+<h1>Task 4:.Take a string variable and practice concatenation, getting length, and extracting parts</h1>
+<script>
+
+var text = "JavaScript";
+
+
+var message = text + " is fun!";
+
+
+var lengthOfText = text.length;
+
+var firstPart = text.slice(0, 4);     
+var lastPart = text.substring(4);     
+
+// Print results
+document.write("Original text: " + text + "<br>");
+document.write("Concatenation: " + message + "<br>");
+document.write("Length: " + lengthOfText + "<br>");
+document.write("First part (slice): " + firstPart + "<br>");
+document.write("Last part (substring): " + lastPart + "<br>");
+</script><hr>
+
+<h1>Task 5:Use template literals to create a formatted string with variables</h1>
+<script>
+
+let name1 = "Alice";
+let age1 = 20;
+let city1 = "New York";
+
+
+let message1 = `Hello, my name is ${name1}. I am ${age1} years old and I live in ${city1}.`;
+
+document.write(message1);
+</script><hr>
+
+<h1>Task 6:.Write a program that checks if a number is even or odd</h1>
+<script>
+
+// Number to check
+let number = 7;
+
+// Check even or odd
+if (number % 2 === 0) {
+    document.write(number + " is even");
+} else {
+    document.write(number + " is odd");
+}
+</script><hr>
+
+<h1>Task 7:Assign a letter grade based on a numerical score</h1>
+<script>
+    let score = 85;
+let grade;
+
+if (score >= 90) {
+    grade = "A";
+} else if (score >= 80) {
+    grade = "B";
+} else if (score >= 70) {
+    grade = "C";
+} else if (score >= 60) {
+    grade = "D";
+} else {
+    grade = "F";
+}
+
+console.log("Score:", score, "Grade:", grade);
+document.write("Score: " + score + "<br>");
+document.write("Grade: " + grade);
+</script><hr>
+
+<h1>Task 8:Use a switch statement to print the day name based on a number (1-7)</h1>
+<script>
+// Number for the day (1–7)
+let dayNumber = 3;
+let dayName;
+
+switch (dayNumber) {
+    case 1:
+        dayName = "Sunday";
+        break;
+    case 2:
+        dayName = "Monday";
+        break;
+    case 3:
+        dayName = "Tuesday";
+        break;
+    case 4:
+        dayName = "Wednesday";
+        break;
+    case 5:
+        dayName = "Thursday";
+        break;
+    case 6:
+        dayName = "Friday";
+        break;
+    case 7:
+        dayName = "Saturday";
+        break;
+    default:
+        dayName = "Invalid day number";
+}
+
+// Print using document.write
+document.write("Day: " + dayName);
+</script><hr>
+
+<h1>Task 9:.Determine if a year is a leap year</h1>
+<script>
+// Year to check
+var year1 = 2024;
+var message;
+
+if ((year1 % 4 === 0 && year1 % 100 !== 0) || (year1 % 400 === 0)) {
+    message = year1 + " is a leap year";
+} else {
+    message = year1 + " is NOT a leap year";
+}
+
+// Print using document.write
+document.write(message);
+</script><hr>
+
+
+<h1>Task 10:Categorize age into child, teenager, adult, senior</h1>
+<script>
+// Age to categorize
+let age = 45;
+let category;
+
+// Categorize age
+if (age >= 0 && age <= 12) {
+    category = "Child";
+} else if (age >= 13 && age <= 19) {
+    category = "Teenager";
+} else if (age >= 20 && age <= 59) {
+    category = "Adult";
+} else if (age >= 60) {
+    category = "Senior";
+} else {
+    category = "Invalid age";
+}
+
+// Print using document.write
+document.write("Age: " + age + "<br>");
+document.write("Category: " + category);
+</script><hr>
+
+<h1>task 11:.Print multiplication table for a given number</h1>
+<script>
+// Number for multiplication table
+let number2 = 5;
+
+// Print multiplication table
+document.write("<h3>Multiplication Table of " + number2 + "</h3>");
+
+for (let i = 1; i <= 10; i++) {
+    document.write(number2 + " × " + i + " = " + (number2 * i) + "<br>");
+}
+</script><hr>
+
+<h1>Task 12:Create a pyramid pattern using numbers with nested loops</h1>
+<script>
+let rows = 5;
+
+for (let i = 1; i <= rows; i++) {      
+    for (let j = 1; j <= i; j++) {     
+        document.write(j + " ");
+    }
+    document.write("<br>");            
+}
+</script><hr>
+
+<h1>task 13:Calculate the sum of numbers from 1 to N using a loop</h1>
+<script>
+let N = 10;  
+let sum = 0;
+
+
+for (let i = 1; i <= N; i++) {
+    sum += i;
+}
+
+
+document.write("The sum of numbers from 1 to " + N + " is: " + sum);
+</script><hr>
+
+<h1>task 14:.Print numbers 1-100, but for multiples of 3 print "Fizz", multiples of 5 print "Buzz", for both print "FizzBuzz"</h1>
+<script>
+for (let i = 1; i <= 100; i++) {
+
+    if (i % 3 === 0 && i % 5 === 0) {
+        document.write("FizzBuzz<br>");
+    } 
+    else if (i % 3 === 0) {
+        document.write("Fizz<br>");
+    } 
+    else if (i % 5 === 0) {
+        document.write("Buzz<br>");
+    } 
+    else {
+        document.write(i + "<br>");
+    }
+
+}
+</script><hr>
+
+<h1>task 15:.Reverse a string using a loop without built-in methods</h1>
+<script>
+// Original string
+var text = "JavaScript";
+var reversed = "";
+
+// Reverse using a loop
+for (let i = text.length - 1; i >= 0; i--) {
+    reversed += text[i];
+}
+
+// Print results
+document.write("Original: " + text + "<br>");
+document.write("Reversed: " + reversed);
+</script><hr>
+
+<h1>task 16:Create an array, add/remove elements, find length, access elements</h1>
+<script>
+// Create an array
+let fruits = ["Apple", "Banana", "Mango"];
+
+// Add elements
+fruits.push("Orange");    
+fruits.unshift("Grapes"); 
+
+// Remove elements
+fruits.pop();
+fruits.shift();            
+
+// Access elements
+let firstFruit = fruits[0];
+let secondFruit = fruits[1];
+
+// Array length
+let length = fruits.length;
+
+// Print results
+document.write("Array: " + fruits + "<br>");
+document.write("First element: " + firstFruit + "<br>");
+document.write("Second element: " + secondFruit + "<br>");
+document.write("Length: " + length);
+</script><hr>
+
+<h1>task 17:Find the largest number in an array</h1>
+<script>
+// Array of numbers
+let numbers = [12, 45, 7, 89, 23, 56];
+
+let largest = numbers[0];  
+
+// Loop to find the largest number
+for (let i = 1; i < numbers.length; i++) {
+    if (numbers[i] > largest) {
+        largest = numbers[i];
+    }
+}
+
+// Print result
+document.write("Array: " + numbers + "<br>");
+document.write("Largest number: " + largest);
+</script><hr>
+
+<h1>Task 18:Calculate sum and average of array elements</h1>
+<script>
+// Array of numbers
+let numbers1 = [10, 20, 30, 40, 50];
+
+let sum1 = 0;
+
+// Calculate sum
+for (let i = 0; i < numbers1.length; i++) {
+    sum += numbers[i];
+}
+
+// Calculate average
+let average = sum1 / numbers1.length;
+
+// Print results
+document.write("Array: " + numbers1 + "<br>");
+document.write("Sum: " + sum1 + "<br>");
+document.write("Average: " + average);
+</script><hr>
+
+<h1>Task 19:.Create new array with only even numbers</h1>
+<script>
+// Original array
+let numbers3 = [3, 8, 12, 5, 7, 20, 14];
+
+let evenNumbers = [];
+
+// Loop to collect even numbers
+for (let i = 0; i < numbers3.length; i++) {
+    if (numbers[i] % 2 === 0) {
+        evenNumbers.push(numbers3[i]);
+    }
+}
+
+// Print results
+document.write("Original Array: " + numbers3 + "<br>");
+document.write("Even Numbers: " + evenNumbers);
+</script><hr>
+
+<h1>Task 20:Check if a specific value exists in an array</h1>
+<script>
+// Array
+let fruits1 = ["Apple", "Banana", "Mango", "Orange"];
+
+// Value to check
+let value = "Mango";
+
+let found = false;
+
+// Loop to check value
+for (let i = 0; i < fruits1.length; i++) {
+    if (fruits1[i] === value) {
+        found = true;
+        break;
+    }
+}
+
+// Print result
+document.write("Array: " + fruits1 + "<br>");
+document.write("Searching for: " + value + "<br>");
+
+if (found) {
+    document.write("Result: Value exists in the array");
+} else {
+    document.write("Result: Value NOT found in the array");
+}
+</script><hr>
+<h1>Task 21:.Write a function that checks if a string is a palindrome</h1>
+
+<script>
+// Function to check palindrome
+function isPalindrome(str) {
+    let reversed = "";
+
+    // Reverse string manually (no built-in reverse)
+    for (let i = str.length - 1; i >= 0; i--) {
+        reversed += str[i];
+    }
+
+    return str === reversed;
+}
+
+// Test string
+let text1 = "madam";
+
+// Check and print result
+document.write("String: " + text1 + "<br>");
+
+if (isPalindrome(text1)) {
+    document.write("Result: It is a palindrome");
+} else {
+    document.write("Result: It is NOT a palindrome");
+}
+</script><hr>
+
+<h1>task 22:Create recursive and iterative factorial functions</h1>
+<script>
+// Iterative factorial function
+function factorialIterative(n) {
+    let result = 1;
+    for (let i = 1; i <= n; i++) {
+        result *= i;
+    }
+    return result;
+}
+
+// Recursive factorial function
+function factorialRecursive(n) {
+    if (n === 0 || n === 1) return 1;
+    return n * factorialRecursive(n - 1);
+}
+
+// Test number
+let number6 = 5;
+
+// Print results
+document.write("Number: " + number6 + "<br>");
+document.write("Iterative Factorial: " + factorialIterative(number6) + "<br>");
+document.write("Recursive Factorial: " + factorialRecursive(number6));
+</script>
+
+M<h1>Task 23:</h1>
+<script>
+// Function to check if a number is prime
+function isPrime(num) {
+    if (num <= 1) return false;        
+    if (num === 2) return true;  
+    if (num % 2 === 0) return false;    
+
+    // Check divisors from 3 to sqrt(num)
+    for (let i = 3; i <= Math.sqrt(num); i += 2) {
+        if (num % i === 0) {
+            return false;
+        }
+    }
+    
+    return true;
+}
+
+// Test number
+let number4 = 29;
+
+// Print result
+document.write("Number: " + number4 + "<br>");
+
+if (isPrime(number4)) {
+    document.write("Result: It is a prime number");
+} else {
+    document.write("Result: It is NOT a prime number");
+}
+</script><hr>
+<h1>Task 24:Generate Fibonacci sequence up to N terms</h1>\
+<script>
+// Number of Fibonacci terms
+var Num = 10;
+
+let fib = [];
+fib[0] = 0;
+fib[1] = 1;
+
+// Generate Fibonacci sequence
+for (let i = 2; i < Num; i++) {
+    fib[i] = fib[i - 1] + fib[i - 2];
+}
+
+// Print results
+document.write("Fibonacci sequence up to " + Num + " terms:<br>");
+
+for (let i = 0; i < Num; i++) {
+    document.write(fib[i] + " ");
+}
+</script><hr>
+
+<h1>Task 25:.Function that validates password \
+    (min 8 chars, has uppercase, lowercase, number)</h1>
+
+<script>
+// Function to validate password
+function validatePassword(password) {
+    let hasUpper = /[A-Z]/.test(password);   // uppercase letter
+    let hasLower = /[a-z]/.test(password);   // lowercase letter
+    let hasNumber = /[0-9]/.test(password);  // number
+    let longEnough = password.length >= 8;    // min 8 chars
+
+    return hasUpper && hasLower && hasNumber && longEnough;
+}
+
+// Test password
+let password = "Test1234";
+
+// Print result
+document.write("Password: " + password + "<br>");
+
+if (validatePassword(password)) {
+    document.write("Result: Password is VALID");
+} else {
+    document.write("Result: Password is INVALID");
+}
+</script><hr>
+
+<h1>Task 26:Remove duplicate values from an array</h1>
+<script>
+// Original array
+let numbers7 = [4, 8, 4, 2, 8, 9, 2, 5];
+
+let unique = [];
+
+// Remove duplicates manually
+for (let i = 0; i < numbers7.length; i++) {
+    if (unique.indexOf(numbers7[i]) === 0 || unique.indexOf(numbers7[i]) > 0 === false);
+    if (unique.indexOf(numbers7[i]) === -1) {
+        unique.push(numbers7[i]);
+    }
+}
+
+// Print results
+document.write("Original Array: " + numbers + "<br>");
+document.write("Array Without Duplicates: " + unique);
+</script><hr>
+
+<h1>Task 27:Sort array of numbers without sort() method</h1>
+<script>
+// Original array
+let numbers8 = [34, 7, 23, 32, 5, 62];
+
+// Bubble Sort (no sort() method)
+for (let i = 0; i < numbers8.length; i++) {
+    for (let j = 0; j < numbers8.length - 1; j++) {
+        if (numbers8[j] > numbers8[j + 1]) {
+            // Swap values
+            let temp = numbers8[j];
+            numbers8[j] = numbers8[j + 1];
+            numbers8[j + 1] = temp;
+        }
+    }
+}
+
+// Print results
+document.write("Sorted Array: " + numbers8);
+</script><hr>
+
+<h1>Task 28:Find two numbers in array that add up to target sum</h1>
+<script>
+// Array and target sum
+let numbers9 = [4, 7, 11, 2, 9, 5];
+let target = 13;
+
+let found1 = false;
+
+// Find two numbers that add up to target
+for (let i = 0; i < numbers9.length; i++) {
+    for (let j = i + 1; j < numbers9.length; j++) {
+        if (numbers9[i] + numbers9[j] === target) {
+            document.write(
+                "Numbers found: " +
+                numbers9[i] + " + " + numbers9[j] + " = " + target
+            );
+            found = true;
+            break;
+        }
+    }
+    if (found) break;
+}
+
+// If no pair found
+if (!found) {
+    document.write("No two numbers add up to " + target);
+}
+</script><hr>
+<h1>Task 29:Create and manipulate 2D arrays</h1>
+<script>
+    let matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+];
+
+// Print whole matrix
+document.write("<h3>Matrix:</h3>");
+for (let i = 0; i < matrix.length; i++) {
+    document.write(matrix[i] + "<br>");
+}
+
+// Access element
+document.write("<br><b>Element at [0][2]:</b> " + matrix[0][2] + "<br>");
+
+// Modify element
+matrix[1][1] = 50;
+document.write("<b>Modified element [1][1]:</b> " + matrix[1][1] + "<br><br>");
+
+// Add row
+matrix.push([10, 11, 12]);
+document.write("<h3>Matrix after adding row:</h3>");
+for (let i = 0; i < matrix.length; i++) {
+    document.write(matrix[i] + "<br>");
+}
+
+// Add column
+for (let i = 0; i < matrix.length; i++) {
+    matrix[i].push(i + 100);
+}
+
+document.write("<h3>Matrix after adding column:</h3>");
+for (let i = 0; i < matrix.length; i++) {
+    document.write(matrix[i] + "<br>");
+}
+
+// Sum of all elements
+let sum2 = 0;
+for (let i = 0; i < matrix.length; i++) {
+    for (let j = 0; j < matrix[i].length; j++) {
+        sum2 += matrix[i][j];
+    }
+}
+document.write("<br><b>Total Sum =</b> " + sum2);
+
+</script><hr>
+<h1>task 30:Split array into chunks of specified size</h1>
+<script>
+    
+function chunkArray(arr, size) {
+    let result = [];
+
+    for (let i = 0; i < arr.length; i += size) {
+        let chunk = arr.slice(i, i + size);
+        result.push(chunk);
+    }
+
+    return result;
+}
+
+// Example array
+let num = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+
+// Chunk size
+let chunkSize = 3;
+
+// Get chunks
+let chunks = chunkArray(num, chunkSize);
+
+// Print results
+document.write("<h3>Original Array:</h3>" + num + "<br><br>");
+document.write("<h3>Chunks:</h3>");
+
+for (let i = 0; i < chunks.length; i++) {
+    document.write("Chunk " + (i + 1) + ": [" + chunks[i] + "]<br>");
+}
+
+</script><br>
+<h1>task 31:.Create person object with properties/methods, modify, delete, iterate</h1>
+<script>
+    let person = {
+    name: "John",
+    age: 25,
+    city: "New York",
+
+    greet: function() {
+        return "Hello, my name is " + this.name;
+    }
+};
+
+// Print original object
+document.write("<h3>Original Person Object:</h3>");
+for (let key in person) {
+    document.write(key + ": " + person[key] + "<br>");
+}
+
+document.write("<br><b>Greeting:</b> " + person.greet() + "<br><br>");
+
+
+// Modify properties
+person.age = 30;
+person.city = "Los Angeles";
+
+document.write("<h3>After Modifying Properties:</h3>");
+for (let key in person) {
+    document.write(key + ": " + person[key] + "<br>");
+}
+document.write("<br>");
+
+
+// Add new property
+person.email = "john@example.com";
+
+document.write("<h3>After Adding Email:</h3>");
+for (let key in person) {
+    document.write(key + ": " + person[key] + "<br>");
+}
+document.write("<br>");
+
+
+// Delete a property
+delete person.city;
+
+document.write("<h3>After Deleting City:</h3>");
+for (let key in person) {
+    document.write(key + ": " + person[key] + "<br>");
+}
+document.write("<br>");
+
+
+// Final iteration
+document.write("<h3>Final Person Object:</h3>");
+for (let key in person) {
+    document.write(key + ": " + person[key] + "<br>");
+}
+</script><hr>
+<h1>task 32:Create product objects, calculate total value</h1>
+<script>
+    let product1 = {
+    name: "Laptop",
+    price: 50000,
+    quantity: 2
+};
+
+let product2 = {
+    name: "Phone",
+    price: 15000,
+    quantity: 3
+};
+
+let product3 = {
+    name: "Headphones",
+    price: 2000,
+    quantity: 5
+};
+
+// Store products in array
+let products = [product1, product2, product3];
+
+// Print products
+document.write("<h3>Product List:</h3>");
+products.forEach(function (p) {
+    document.write(
+        p.name + " - Price: " + p.price + 
+        " - Qty: " + p.quantity + 
+        " - Value: " + (p.price * p.quantity) + "<br>"
+    );
+});
+
+// Calculate total value of all products
+let totalValue = 0;
+
+for (let i = 0; i < products.length; i++) {
+    totalValue += products[i].price * products[i].quantity;
+}
+
+document.write("<br><h3>Total Inventory Value:</h3>");
+document.write("Rs. " + totalValue);
+</script><hr>
+<h1>Task 33:.Object with array of grades, calculate average, find highest/lowest</h1>
+<script>
+    let student = {
+    name: "Alex",
+    grades: [85, 92, 78, 90, 88],
+
+    // Method to calculate average
+    getAverage: function() {
+        let sum = 0;
+        for (let i = 0; i < this.grades.length; i++) {
+            sum += this.grades[i];
+        }
+        return sum / this.grades.length;
+    },
+
+    // Method to find highest grade
+    getHighest: function() {
+        let max = this.grades[0];
+        for (let i = 1; i < this.grades.length; i++) {
+            if (this.grades[i] > max) {
+                max = this.grades[i];
+            }
+        }
+        return max;
+    },
+
+    // Method to find lowest grade
+    getLowest: function() {
+        let min = this.grades[0];
+        for (let i = 1; i < this.grades.length; i++) {
+            if (this.grades[i] < min) {
+                min = this.grades[i];
+            }
+        }
+        return min;
+    }
+};
+
+// Print student information
+document.write("<h3>Student Grades:</h3>");
+document.write("Name: " + student.name + "<br>");
+document.write("Grades: " + student.grades + "<br><br>");
+
+// Print calculated results
+document.write("<b>Average Grade:</b> " + student.getAverage() + "<br>");
+document.write("<b>Highest Grade:</b> " + student.getHighest() + "<br>");
+document.write("<b>Lowest Grade:</b> " + student.getLowest() + "<br>");
+
+</script><hr>
+<h1>Task 34:Create function to deeply copy nested objects</h1>
+<script>
+    function deepCopy(obj) {
+    // If value is NOT an object, return directly
+    if (obj === null || typeof obj !== "object") {
+        return obj;
+    }
+
+    // If value is an array → create new array and copy elements
+    if (Array.isArray(obj)) {
+        let newArr = [];
+        for (let i = 0; i < obj.length; i++) {
+            newArr[i] = deepCopy(obj[i]); // recursive call
+        }
+        return newArr;
+    }
+
+    // If value is an object → create new object and copy keys
+    let newObj = {};
+    for (let key in obj) {
+        newObj[key] = deepCopy(obj[key]); // recursive call
+    }
+    return newObj;
+}
+
+// Example nested object
+let original = {
+    name: "John",
+    details: {
+        age: 25,
+        hobbies: ["reading", "coding", "music"],
+        address: { city: "London", zip: 1001 }
+    }
+};
+
+// Create deep copy
+let copied = deepCopy(original);
+
+// Modify copied object to prove deep copy works
+copied.details.hobbies[0] = "gaming";
+copied.details.address.city = "Paris";
+
+// Print original and copied
+document.write("<h3>Original Object:</h3>");
+document.write(JSON.stringify(original) + "<br><br>");
+
+document.write("<h3>Deep Copied Object:</h3>");
+document.write(JSON.stringify(copied));
+
+</script><hr>
+
+<h1>Task 35:Combine multiple objects into one</h1>
+<script>
+    function combineObjects(...objs) {
+    let result = {};
+
+    for (let i = 0; i < objs.length; i++) {
+        for (let key in objs[i]) {
+            result[key] = objs[i][key];   // copy properties
+        }
+    }
+
+    return result;
+}
+
+// Example objects
+let obj1 = { name: "Alice", age: 22 };
+let obj2 = { city: "London", age: 30 };  
+let obj3 = { hobby: "Music", active: true };
+
+// Combine them
+let finalObject = combineObjects(obj1, obj2, obj3);
+
+// Print results
+document.write("<h3>Object 1:</h3>" + JSON.stringify(obj1) + "<br><br>");
+document.write("<h3>Object 2:</h3>" + JSON.stringify(obj2) + "<br><br>");
+document.write("<h3>Object 3:</h3>" + JSON.stringify(obj3) + "<br><br>");
+
+document.write("<h2>Combined Object:</h2>");
+document.write(JSON.stringify(finalObject));
+
+</script><hr>
+
+<h1>Create interactive list where users can add/remove items</h1>
+<h2>Interactive List</h2>
+
+<input type="text" id="itemInput" placeholder="Enter item">
+<button onclick="addItem()">Add</button>
+
+<ul id="itemList"></ul>
+
+<script>
+function addItem() {
+    let text = document.getElementById("itemInput").value;
+
+    if (text === "") {
+        alert("Please enter an item!");
+        return;
+    }
+
+    // Create list item
+    let li = document.createElement("li");
+    li.textContent = text;
+
+    // Create remove button
+    let btn = document.createElement("button");
+    btn.textContent = "Remove";
+    btn.style.marginLeft = "10px";
+
+    // Remove item when button clicked
+    btn.onclick = function() {
+        li.remove();
+    };
+
+    // Add button to list item
+    li.appendChild(btn);
+
+    // Add item to list
+    document.getElementById("itemList").appendChild(li);
+
+    // Clear input
+    document.getElementById("itemInput").value = "";
+}
+</script><hr>
+
+<h1>Task 36:Create dark/light mode toggle</h1>
+<style>
+        body {
+            transition: 0.3s;
+            font-family: Arial;
+        }
+
+        .dark {
+            background-color: #222;
+            color: white;
+        }
+
+        .light {
+            background-color: white;
+            color: black;
+        }
+
+        button {
+            padding: 10px 18px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body class="light">
+
+<h2>Dark / Light Mode Toggle</h2>
+
+<button onclick="toggleMode()">Toggle Mode</button>
+
+<script>
+function toggleMode() {
+    let body = document.body;
+
+    if (body.classList.contains("light")) {
+        body.classList.remove("light");
+        body.classList.add("dark");
+    } else {
+        body.classList.remove("dark");
+        body.classList.add("light");
+    }
+}
+</script><hr>
+
+<h1>Validate form inputs with real-time feedback</h1>
+<style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+
+        input {
+            display: block;
+            margin-bottom: 10px;
+            padding: 8px;
+            width: 250px;
+        }
+
+        .error {
+            color: red;
+            font-size: 14px;
+            height: 18px;
+        }
+
+        .success {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Form with Real-Time Validation</h2>
+
+<form>
+    <label>Name:</label>
+    <input type="text" id="name">
+    <div id="nameError" class="error"></div>
+
+    <label>Email:</label>
+    <input type="text" id="email">
+    <div id="emailError" class="error"></div>
+
+    <label>Password:</label>
+    <input type="password" id="password">
+    <div id="passError" class="error"></div>
+</form>
+
+<script>
+document.getElementById("name").addEventListener("input", function () {
+    let name = this.value;
+    let error = document.getElementById("nameError");
+
+    if (name.length < 3) {
+        error.textContent = "Name must be at least 3 characters";
+    } else {
+        error.textContent = "";
+    }
+});
+
+document.getElementById("email").addEventListener("input", function () {
+    let email = this.value;
+    let error = document.getElementById("emailError");
+
+    let pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!pattern.test(email)) {
+        error.textContent = "Enter a valid email";
+    } else {
+        error.textContent = "";
+    }
+});
+
+document.getElementById("password").addEventListener("input", function () {
+    let pass = this.value;
+    let error = document.getElementById("passError");
+
+    let upper = /[A-Z]/;
+    let lower = /[a-z]/;
+    let number = /[0-9]/;
+
+    if (pass.length < 8) {
+        error.textContent = "Password must be at least 8 characters";
+    } 
+    else if (!upper.test(pass)) {
+        error.textContent = "Must contain an uppercase letter";
+    }
+    else if (!lower.test(pass)) {
+        error.textContent = "Must contain a lowercase letter";
+    }
+    else if (!number.test(pass)) {
+        error.textContent = "Must contain a number";
+    }
+    else {
+        error.textContent = "";
+    }
+});
+</script><hr>
+
+<h1>Task 39:Create increment/decrement counter with buttons</h1>
+<style>
+
+ #counter {
+            font-size: 30px;
+            margin: 20px 0;
+        }
+        button {
+            padding: 10px 18px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Increment / Decrement Counter</h2>
+
+<div id="counter">0</div>
+
+<button onclick="decrease()">−</button>
+<button onclick="increase()">+</button>
+
+<script>
+let count = 0;
+
+function increase() {
+    count++;
+    document.getElementById("counter").textContent = count;
+}
+
+function decrease() {
+    count--;
+    document.getElementById("counter").textContent = count;
+}
+</script>
+ #counter {
+            font-size: 30px;
+            margin: 20px 0;
+        }
+        button {
+            padding: 10px 18px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Increment / Decrement Counter</h2>
+
+<div id="counter">0</div>
+
+<button onclick="decrease()">−</button>
+<button onclick="increase()">+</button>
+
+<script>
+let count = 0;
+
+function increase() {
+    count++;
+    document.getElementById("counter").textContent = count;
+}
+
+function decrease() {
+    count--;
+    document.getElementById("counter").textContent = count;
+}
+</script><hr>
+
+<h1>Task 40:Simple gallery with next/previous buttons</h1>
+<style>
+    img {
+            width: 350px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 10px 16px;
+            font-size: 18px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Simple Image Gallery</h2>
+
+<img id="galleryImage" src="https://via.placeholder.com/350x250?text=Image+1">
+
+<br>
+
+<button onclick="prevImage()">Previous</button>
+<button onclick="nextImage()">Next</button>
+
+<script>
+// Array of image URLs
+let images = [
+    "https://via.placeholder.com/350x250?text=Image+1",
+    "https://via.placeholder.com/350x250?text=Image+2",
+    "https://via.placeholder.com/350x250?text=Image+3",
+    "https://via.placeholder.com/350x250?text=Image+4"
+];
+
+let index = 0;
+
+function showImage() {
+    document.getElementById("galleryImage").src = images[index];
+}
+
+function nextImage() {
+    index++;
+    if (index >= images.length) {
+        index = 0; // loop back to first
+    }
+    showImage();
+}
+
+function prevImage() {
+    index--;
+    if (index < 0) {
+        index = images.length - 1; // go to last image
+    }
+    showImage();
+}
+</script><hr>
+
+<h1>Task 41:Use spread operator to merge arrays/objects, rest for function parameters</h1>
+<script>
+    let arr1 = [1, 2, 3];
+let arr2 = [4, 5, 6];
+
+let mergedArray = [...arr1, ...arr2];
+
+document.write("<h3>Merged Array:</h3>" + mergedArray + "<br><br>");
+
+
+// ---------- Spread with Objects ----------
+let obj1 = { name: "Alice", age: 20 };
+let obj2 = { city: "London", age: 25 };
+
+let mergedObject = { ...obj1, ...obj2 };
+
+document.write("<h3>Merged Object:</h3>" + JSON.stringify(mergedObject) + "<br><br>");
+
+
+// ---------- Rest Parameter in Function ----------
+function sum(...numbers) {
+    let total = 0;
+    for (let num of numbers) {
+        total += num;
+    }
+    return total;
+}
+
+let totalSum = sum(10, 20, 30, 40);
+
+document.write("<h3>Sum using Rest Parameter:</h3>" + totalSum);
+
+</script><hr>
+<h1>Task 42:Extract values from arrays/objects using destructuring</h1>
+<script>
+    let numbers = [10, 20, 30, 40];
+
+// Extract first two values
+let [a, b] = numbers;
+
+// Extract with skipping and default value
+let [x, , y, z = 100] = numbers;
+
+document.write("<h3>Array Destructuring:</h3>");
+document.write("a = " + a + "<br>");
+document.write("b = " + b + "<br>");
+document.write("x = " + x + "<br>");
+document.write("y = " + y + "<br>");
+document.write("z (default 100) = " + z + "<br><br>");
+
+
+// ---------- Object Destructuring ----------
+let person = {
+    name: "John",
+    age: 25,
+    city: "Paris",
+    country: "France"
+};
+
+// Extract specific values
+let { name, age, city } = person;
+
+// Rename during destructuring
+let { country: nation } = person;
+
+document.write("<h3>Object Destructuring:</h3>");
+document.write("Name = " + name + "<br>");
+document.write("Age = " + age + "<br>");
+document.write("City = " + city + "<br>");
+document.write("Country (renamed to nation) = " + nation + "<br><br>");
+
+
+// ---------- Nested Object Destructuring ----------
+let user = {
+    username: "alex123",
+    address: {
+        street: "Main Road",
+        zip: 5001
+    }
+};
+
+let { address: { street, zip } } = user;
+
+document.write("<h3>Nested Object Destructuring:</h3>");
+document.write("Street = " + street + "<br>");
+document.write("Zip = " + zip + "<br>");
+
+</script><hr>
+<h1>Task 43:Use Map and Set data structures for specific problems</h1>
+<h1>Task 44:Create promise that resolves/rejects based on conditions</h1>
+<script>
+    function checkNumber(num) {
+    return new Promise((resolve, reject) => {
+        if (num > 0) {
+            resolve("Success! Number is positive.");
+        } else {
+            reject("Error! Number must be positive.");
+        }
+    });
+}
+
+// Using the promise
+checkNumber(5)
+    .then(msg => console.log(msg))
+    .catch(err => console.log(err));
+
+
+
+</script>
+
+<h1>Task 45:Fetch data from mock API using async/await</h1>
+<script>
+    async function fetchUsers() {
+    try {
+        const response = await fetch("https://jsonplaceholder.typicode.com/users");
+
+        // Convert response to JSON
+        const data = await response.json();
+
+        console.log("Fetched Users:", data);
+    } catch (error) {
+        console.log("Error fetching data:", error);
+    }
+}
+
+fetchUsers();
+
+</script>
+
+
+
+
+
+
+
+</body>
+</html>

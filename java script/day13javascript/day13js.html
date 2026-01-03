@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Task1:1.Check whether a number is positive, negative, or zero.</h1>
+    <script>
+    var num = prompt("Enter a number:");
+
+    num = Number(num); // convert input to number
+
+    if (num > 0) {
+        document.write(num + " is a positive number.");
+    } else if (num < 0) {
+        document.write(num + " is a negative number.");
+    } else {
+        document.write("The number is zero.");
+    }
+</script><hr>
+<h1>Task2:2.Find if a given number is even or odd.</h1>
+<script>
+    var num = prompt("Enter a number:");
+    num = Number(num);
+
+    if (num % 2 === 0) {
+        document.write(num + " is an even number.");
+    } else {
+        document.write(num + " is an odd number.");
+    }
+</script><hr>
+<h1>Task 3:Check if a person is eligible to vote based on age.</h1>
+<script>
+    var age = prompt("Enter your age:");
+    age = Number(age);
+
+    if (age >= 18) {
+        document.write("You are eligible to vote.");
+    } else {
+        document.write("You are NOT eligible to vote.");
+    }
+</script><hr>
+
+<h1>Task 4:Compare two numbers and print the greater one.<script>
+    var num1 = prompt("Enter the first number:");
+    var num2 = prompt("Enter the second number:");
+
+    num1 = Number(num1);
+    num2 = Number(num2);
+
+    if (num1 > num2) {
+        document.write(num1 + " is greater than " + num2);
+    } else if (num2 > num1) {
+        document.write(num2 + " is greater than " + num1);
+    } else {
+        document.write("Both numbers are equal.");
+    }
+</script><hr>
+
+<h1>Task 5:Check whether a year is a leap year.</h1>
+<script>
+    var year = prompt("Enter a year:");
+    year = Number(year);
+
+    if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
+        document.write(year + " is a leap year.");
+    } else {
+        document.write(year + " is NOT a leap year.");
+    }
+</script><hr>
+
+<h1>Task 6:Validate username length (minimum 5 characters).</h1>
+<script>
+    var username = prompt("Enter a username:");
+
+    if (username.length >= 5) {
+        document.write("Valid username.");
+    } else {
+        document.write("Invalid username. Minimum 5 characters required.");
+    }
+</script><hr>
+<h1>Task 7:Check if a given character is a vowel or consonant.</h1>
+<script>
+    var ch = prompt("Enter a character:");
+
+    // Convert to lowercase for easier checking
+    ch = ch.toLowerCase();
+
+    if (ch.length !== 1 || !isNaN(ch)) {
+        document.write("Please enter a valid alphabet character.");
+    }
+    else if (ch === 'a' || ch === 'e' || ch === 'i' || ch === 'o' || ch === 'u') {
+        document.write(ch + " is a vowel.");
+    } else {
+        document.write(ch + " is a consonant.");
+    }
+</script><hr>
+<h1>Task 8:.Print grade based on marks using conditions.</h1>
+<script>
+    var marks = prompt("Enter your marks:");
+    marks = Number(marks);
+
+    if (marks >= 90 && marks <= 100) {
+        document.write("Grade: A");
+    } else if (marks >= 80) {
+        document.write("Grade: B");
+    } else if (marks >= 70) {
+        document.write("Grade: C");
+    } else if (marks >= 60) {
+        document.write("Grade: D");
+    } else if (marks >= 0) {
+        document.write("Grade: F");
+    } else {
+        document.write("Invalid marks entered.");
+    }
+</script><hr>
+
+<h1>Task 9:.Check if a number is divisible by both 3 and 5.</h1>
+<script>
+    var num = prompt("Enter a number:");
+    num = Number(num);
+
+    if (num % 3 === 0 && num % 5 === 0) {
+        document.write(num + " is divisible by both 3 and 5.");
+    } else {
+        document.write(num + " is NOT divisible by both 3 and 5.");
+    }
+</script><hr>
+
+<h1>Task 10:Display “AM” or “PM” based on hour value.</h1>
+<script>
+    var hour = prompt("Enter hour (0–23):");
+    hour = Number(hour);
+
+    if (hour >= 0 && hour <= 23) {
+        if (hour < 12) {
+            document.write("AM");
+        } else {
+            document.write("PM");
+        }
+    } else {
+        document.write("Invalid hour! Please enter a value between 0 and 23.");
+    }
+</script><hr>
+
+<h1>tASK 11:Print numbers from 1 to 10 using a loop.</h1>
+<script>
+    for (var i = 1; i <= 10; i++) {
+        document.write(i + "<br>");
+    }
+</script><hr>
+
+<h1>Task 12:Print all even numbers between 1 and 50.</h1>
+
+<script>
+    for (var i = 1; i <= 50; i++) {
+        if (i % 2 === 0) {
+            document.write(i + "<br>");
+        }
+    }
+</script><hr>
+
+<h1>Task 13:.Calculate the sum of numbers from 1 to n.</h1>
+<script>
+    var n = prompt("Enter a number:");
+    n = Number(n);
+
+    var sum = 0;
+
+    for (var i = 1; i <= n; i++) {
+        sum += i;
+    }
+
+    document.write("The sum of numbers from 1 to " + n + " is: " + sum);
+</script><hr>
+
+<h1>Print multiplication table of a given number.</h1>
+<script>
+    var num = prompt("Enter a number:");
+    num = Number(num);
+
+    document.write("Multiplication Table of " + num + "<br><br>");
+
+    for (var i = 1; i <= 10; i++) {
+        document.write(num + " x " + i + " = " + (num * i) + "<br>");
+    }
+</script><hr>
+
+<h1>Task 15:Reverse a number using a loop.</h1>
+<script>
+    var num = prompt("Enter a number:");
+    var original = num; 
+    num = Number(num);
+
+    var reverse = 0;
+
+    while (num > 0) {
+        var digit = num % 10;
+        reverse = reverse * 10 + digit;
+        num = Math.floor(num / 10);
+    }
+
+    document.write("Original number: " + original + "<br>");
+    document.write("Reversed number: " + reverse);
+</script><hr>
+
+<h1>Task 16:Count digits in a given number.</h1>
+<script>
+    var num = prompt("Enter a number:");
+    var temp = Math.abs(Number(num)); 
+
+    var count = 0;
+
+    if (temp === 0) {
+        count = 1;  
+    } else {
+        while (temp > 0) {
+            temp = Math.floor(temp / 10);
+            count++;
+        }
+    }
+
+    document.write("Number of digits in " + num + " is: " + count);
+</script><hr>
+
+<h1>Task 17:.Print all elements of an array using a loop.</h1>
+<script>
+    var arr = [10, 20, 30, 40, 50];
+
+    document.write("Array Elements:<br><br>");
+
+    for (var i = 0; i < arr.length; i++) {
+        document.write(arr[i] + "<br>");
+    }
+</script><hr>
+
+<h1>Task 18:Find factorial of a number using a loop.</h1>
+<script>
+    var num = prompt("Enter a number:");
+    num = Number(num);
+
+    var factorial = 1;
+
+    for (var i = 1; i <= num; i++) {
+        factorial *= i;
+    }
+
+    document.write("Factorial of " + num + " is: " + factorial);
+</script><hr>
+
+<h1>task 19:Print Fibonacci series up to n terms.</h1>
+<script>
+    var n = prompt("Enter number of terms:");
+    n = Number(n);
+
+    var a = 0, b = 1, nextTerm;
+
+    document.write("Fibonacci Series:<br><br>");
+
+    for (var i = 1; i <= n; i++) {
+        document.write(a + "<br>");
+        nextTerm = a + b;
+        a = b;
+        b = nextTerm;
+    }
+</script><hr>
+
+<h1>task 20:Find the largest number in an array using a loop.</h1>
+<script>
+    var arr = [12, 45, 7, 89, 34, 56];
+
+    var largest = arr[0];
+
+    for (var i = 1; i < arr.length; i++) {
+        if (arr[i] > largest) {
+            largest = arr[i];
+        }
+    }
+
+    document.write("Array: " + arr + "<br><br>");
+    document.write("Largest number is: " + largest);
+</script><hr>
+
+<h1>Task 21:.Find the length of a given string.</h1>
+<script>
+    var str = prompt("Enter a string:");
+
+    document.write("The length of the string \"" + str + "\" is: " + str.length);
+</script><hr>
+
+<h1>Task 22:Convert a string to uppercase.</h1>
+<script>
+    var str = prompt("Enter a string:");
+
+    var upperStr = str.toUpperCase();
+
+    document.write("Uppercase string: " + upperStr);
+</script><hr>
+
+<h1>task 23:Check whether a string contains the word “JavaScript”.</h1>
+<script>
+    var str = prompt("Enter a string:");
+
+    if (str.includes("JavaScript")) {
+        document.write("The string contains the word 'JavaScript'.");
+    } else {
+        document.write("The string does NOT contain the word 'JavaScript'.");
+    }
+</script><hr>
+
+<h1>task 24:Reverse a given string.</h1>
+<script>
+    var str = prompt("Enter a string:");
+
+    var reversed = "";
+
+    for (var i = str.length - 1; i >= 0; i--) {
+        reversed += str[i];
+    }
+
+    document.write("Original string: " + str + "<br>");
+    document.write("Reversed string: " + reversed);
+</script><hr>
+
+<h1>Task 25:Count number of vowels in a string.</h1>
+<script>
+var str = prompt("Enter a string:");
+    var count = 0;
+    str = str.toLowerCase();
+
+    for (var i = 0; i < str.length; i++) {
+        if (str[i] === 'a' || str[i] === 'e' || str[i] === 'i' || str[i] === 'o' || str[i] === 'u') {
+            count++;
+        }
+    }
+
+    document.write("The number of vowels in the string is: " + count);
+</script><hr>
+
+<h1>Task 26:Replace all spaces in a string with hyphens.</h1>
+<script>
+    var str = prompt("Enter a string:");
+
+    var replaced = str.replace(/ /g, "-");
+
+    document.write("Original string: " + str + "<br>");
+    document.write("Modified string: " + replaced);
+</script><hr>
+
+<h1>Task 27:Check if a string is a palindrome</h1>
+<script>
+    var str = prompt("Enter a string:");
+
+
+    var lowerStr = str.toLowerCase();
+
+    var reversed = "";
+    for (var i = lowerStr.length - 1; i >= 0; i--) {
+        reversed += lowerStr[i];
+    }
+
+    if (lowerStr === reversed) {
+        document.write(str + " is a palindrome.");
+    } else {
+        document.write(str + " is NOT a palindrome.");
+    }
+</script><hr>
+
+<h1>Task 28:Extract first 5 characters from a string.</h1>
+<script>
+    var str = prompt("Enter a string:");
+
+    var firstFive = str.substring(0, 5);
+
+    document.write("Original string: " + str + "<br>");
+    document.write("First 5 characters: " + firstFive);
+</script><hr>
+
+<h1>Task 29:Remove extra spaces from a string</h1>
+<script>
+    var str = prompt("Enter a string with extra spaces:");
+    var cleaned = str.trim().replace(/\s+/g, " ");
+
+    document.write("Original string: " + str + "<br>");
+    document.write("Cleaned string: " + cleaned);
+</script><hr>
+
+<h1>Task 30:.Find the index of a specific character in a string. </h1>
+
+<script>
+    var str = prompt("Enter a string:");
+    var ch = prompt("Enter a character to find its index:");
+
+    var index = str.indexOf(ch);
+
+    if (index !== -1) {
+        document.write("The character '" + ch + "' is found at index: " + index);
+    } else {
+        document.write("The character '" + ch + "' is NOT found in the string.");
+    }
+</script><hr>
+
+<h1>Task 31:Add a new element to the end of an array.</h1>
+<script>
+    var arr = [10, 20, 30, 40];
+
+    var newElement = prompt("Enter a new element to add:");
+    arr.push(newElement);
+
+    document.write("Updated Array: " + arr);
+</script><hr>
+
+<h1>Task 32:Remove the first element from an array.</h1>
+<script>
+    var arr = [10, 20, 30, 40, 50];
+
+    arr.shift(); // removes the first element
+
+    document.write("Updated Array: " + arr);
+</script><hr>
+<h1>Task 33:.Find the length of an array.</h1>
+<script>
+    var arr = [10, 20, 30, 40, 50];
+
+    document.write("Array: " + arr + "<br>");
+    document.write("Length of the array: " + arr.length);
+</script><hr>
+
+<h1>Task 34:Check if an element exists in an array.</h1>
+<script>
+    var arr = [10, 20, 30, 40, 50];
+
+    var element = prompt("Enter an element to check:");
+    element = Number(element); // convert to number
+
+    if (arr.includes(element)) {
+        document.write("The element " + element + " exists in the array.");
+    } else {
+        document.write("The element " + element + " does NOT exist in the array.");
+    }
+</script><hr>
+
+<h1>Task 35:Sort an array of numbers in ascending order.</h1>
+<script>
+var arr = [40, 10, 5, 80, 25];
+
+    arr.sort(function(a, b) {
+        return a - b;
+    });
+
+    document.write("Sorted Array (Ascending): " + arr);
+</script><hr>
+
+<h1>Task 36:Reverse an array.</h1>
+<script>
+    var arr = [10, 20, 30, 40, 50];
+
+    arr.reverse(); // reverses the array
+
+    document.write("Reversed Array: " + arr);
+</script><hr>
+
+<h1>Task 37:Find the sum of all elements in an array.</h1>
+<script>
+    var arr = [10, 20, 30, 40, 50];
+
+    var sum = 0;
+
+    for (var i = 0; i < arr.length; i++) {
+        sum += arr[i];
+    }
+
+    document.write("Array: " + arr + "<br>");
+    document.write("Sum of all elements: " + sum);
+</script><hr>
+
+<h1>Task 38:Find the smallest number in an array.</h1>
+<script>
+    var arr = [12, 5, 89, 2, 45, 7];
+
+    var smallest = arr[0];
+
+    for (var i = 1; i < arr.length; i++) {
+        if (arr[i] < smallest) {
+            smallest = arr[i];
+        }
+    }
+
+    document.write("Array: " + arr + "<br>");
+    document.write("Smallest number is: " + smallest);
+</script><hr>
+
+<h1>task 39:Merge two arrays into one.</h1>
+<script>
+    var arr1 = [10, 20, 30];
+    var arr2 = [40, 50, 60];
+
+    // Merge arrays
+    var mergedArray = arr1.concat(arr2);
+
+    document.write("Array 1: " + arr1 + "<br>");
+    document.write("Array 2: " + arr2 + "<br><br>");
+    document.write("Merged Array: " + mergedArray);
+</script><hr>
+
+<h1>task 40:.Remove duplicate values from an array.</h1>
+<script>
+    var arr = [10, 20, 10, 30, 20, 40, 30];
+
+    // Remove duplicates using Set
+    var uniqueArr = [...new Set(arr)];
+
+    document.write("Original Array: " + arr + "<br>");
+    document.write("Array without duplicates: " + uniqueArr);
+</script><hr>
+
+<h1>task 41:Store a username in localStorage.</h1>
+<script>
+    
+    var username = prompt("Enter your username:");
+
+    localStorage.setItem("username", username);
+
+    document.write("Username stored successfully in localStorage!");
+</script><hr>
+
+<h1>Task 42:.Retrieve and display data from localStorage.</h1>
+<script>
+
+    var username = localStorage.getItem("username");
+
+    if (username) {
+        document.write("Stored Username: " + username);
+    } else {
+        document.write("No username found in localStorage.");
+    }
+</script><hr>
+
+<h1>Task 43:Remove a specific item from localStorage.</h1>
+<script>
+
+    var key = prompt("Enter the localStorage key to remove:");
+
+ 
+    localStorage.removeItem(key);
+
+    document.write("Item with key '" + key + "' has been removed from localStorage.");
+</script><hr>
+
+<h1>task 44:Clear all data from sessionStorage.</h1>
+<script>
+
+    sessionStorage.clear();
+
+    document.write("All data has been cleared from sessionStorage.");
+</script><hr>
+<h1>Task 45:Store an array in localStorage using JSON.</h1>
+
+<script>
+    // Sample array
+    var arr = [10, 20, 30, 40, 50];
+
+    // Convert array to JSON string and store it
+    localStorage.setItem("myArray", JSON.stringify(arr));
+
+    document.write("Array stored in localStorage successfully!");
+</script><hr>
+<h1>Task 46:Convert a JavaScript object into JSON string.</h1>
+<script>
+    // JavaScript object
+    var student = {
+        name: "John",
+        age: 20,
+        grade: "A"
+    };
+
+    // Convert object to JSON string
+    var jsonStr = JSON.stringify(student);
+
+    document.write("JavaScript Object:<br>" + JSON.stringify(student, null, 2) + "<br><br>");
+    document.write("JSON String: " + jsonStr);
+</script><hr>
+
+<h1>Task 47:Convert a JSON string back to JavaScript object.</h1>
+<script>
+    // JSON string
+    var jsonStr = '{"name":"John","age":20,"grade":"A"}';
+
+    // Convert JSON string to JavaScript object
+    var obj = JSON.parse(jsonStr);
+
+    document.write("JSON String: " + jsonStr + "<br><br>");
+    document.write("Converted JavaScript Object:<br>");
+    document.write("Name: " + obj.name + "<br>");
+    document.write("Age: " + obj.age + "<br>");
+    document.write("Grade: " + obj.grade);
+</script><hr>
+
+<h1>Task 48:.Access a specific value from a JSON object</h1>
+<script>
+    // JSON object (as a normal JS object)
+    var student = {
+        name: "Alice",
+        age: 22,
+        course: "JavaScript"
+    };
+
+    // Access a specific value (example: name)
+    var value = student.name; // or student["name"]
+
+    document.write("JSON Object: " + JSON.stringify(student) + "<br><br>");
+    document.write("Accessed Value (name): " + value);
+</script><hr>
+<h1>Task 49:Handle a division by zero error using try-catch.</h1>
+<script>
+    try {
+        var num1 = Number(prompt("Enter the numerator:"));
+        var num2 = Number(prompt("Enter the denominator:"));
+
+        if (num2 === 0) {
+            throw "Error: Division by zero is not allowed!";
+        }
+
+        var result = num1 / num2;
+        document.write("Result: " + result);
+    } 
+    catch (error) {
+        document.write(error);
+    }
+</script><hr>
+<h1>task 50:Display a custom error message when input is empty</h1>
+<script>
+    try {
+        var input = prompt("Enter something:");
+
+        if (input === "" || input === null) {
+            throw "Error: Input cannot be empty!";
+        }
+
+        document.write("You entered: " + input);
+    }
+    catch (error) {
+        document.write(error);
+    }
+</script>
+
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    /*task 1*/
+    .container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+
+        #name {
+            font-size: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        /* task 2*/
+          button {
+            padding: 12px 25px;
+            margin: 10px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        #message {
+            margin-top: 30px;
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* task 3 */
+         input {
+            padding: 10px;
+            font-size: 18px;
+            width: 250px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin-left: 10px;
+            cursor: pointer;
+        }
+
+        #output {
+            margin-top: 30px;
+            font-size: 22px;
+            font-weight: bold;
+            color: #333;
+        }
+        /*task 4 */
+        #colorBox {
+            width: 300px;
+            height: 200px;
+            background-color: lightgray;
+            margin: 50px auto;
+            border-radius: 8px;
+            transition: background-color 0.3s ease;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        /*task 5*/
+         input {
+            padding: 10px;
+            width: 250px;
+            margin: 10px;
+            font-size: 18px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        /* task 6*/
+        img {
+            width: 250px;
+            margin-top: 20px;
+            display: none; /* Hidden by default */
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        /* task 7*/
+         p {
+            font-size: 22px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        /*task 8 */
+        ul {
+            list-style-type: square; /* circle | disc | none */
+            padding-left: 20px;
+        }
+
+        li {
+            font-size: 20px;
+            margin: 8px 0;
+            padding: 8px;
+            background: #f3f3f3;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        li:hover {
+            background: #ddd;
+            cursor: pointer;
+        }
+        /*task 9 */
+         input {
+            padding: 10px;
+            font-size: 18px;
+            width: 300px;
+        }
+
+        #charCount {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+/*task 10 */
+#myText {
+            font-size: 22px;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+        /*task 11 */
+        input {
+            padding: 10px;
+            width: 300px;
+            font-size: 18px;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+            transition: border-color 0.3s;
+        }
+
+        /* Change border color on focus */
+        input:focus {
+            border-color: #4CAF50; /* green border */
+            outline: none; /* remove default outline */
+        }
+        /*task 12 */
+         #day {
+            font-size: 28px;
+            font-weight: bold;
+            color: #4CAF50;
+            margin-top: 20px;
+        }
+        /* task 13*/
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        input[type="checkbox"] {
+            transform: scale(1.2);
+            margin-right: 10px;
+        }
+        /*task 15 */
+        .card {
+            background-color: #fff;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            overflow: hidden;
+            transition: transform 0.3s;
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: auto;
+        }
+
+        .card h3 {
+            margin: 15px 0 5px 0;
+            font-size: 22px;
+        }
+
+        .card p {
+            padding: 0 15px 15px 15px;
+            color: #555;
+        }
+
+        .card button {
+            margin-bottom: 15px;
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+
+        .card button:hover {
+            background-color: #45a049;
+        }
+        /* task 16 */
+        input, button {
+            padding: 10px;
+            margin: 10px;
+            font-size: 18px;
+        }
+        /*task 19*/
+         #result {
+            margin-top: 20px;
+            font-size: 22px;
+            font-weight: bold;
+            color: #4CAF50;
+        }
+        /* task 22 */
+        button:disabled {
+            background-color: gray;
+            cursor: not-allowed;
+        }
+        /* task 23 */
+         .box {
+            width: 200px;
+            height: 100px;
+            background-color: lightgray;
+            margin: 30px auto;
+            transition: 0.5s;
+            padding: 20px;
+            text-align: center;
+            font-size: 20px;
+        }
+
+        .rounded {
+            border-radius: 20px;
+        }
+
+        .shadow {
+            box-shadow: 0px 0px 10px #000;
+        }
+
+        .color {
+            background-color: lightblue;
+        }
+
+        button {
+            padding: 10px 15px;
+            font-size: 18px;
+            cursor: pointer;
+            display: block;
+            margin: 10px auto;
+        }
+        /* task 24 */
+        .footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        .footer p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+
+        .footer a {
+            color: #00d1ff;
+            text-decoration: none;
+        }
+        /*task 25 */
+         #message {
+            font-size: 22px;
+            color: green;
+            margin-top: 20px;
+        }
+        /* task 27 */
+         input {
+            padding: 10px;
+            font-size: 18px;
+            width: 200px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin-top: 15px;
+        }
+
+        #error {
+            color: red;
+            margin-top: 10px;
+        }
+        /*task 27*/
+        ul {
+            display: inline-block;
+            text-align: left;
+            padding: 0;
+        }
+
+        li {
+            list-style: none;
+            background: lightgray;
+            padding: 10px;
+            margin-bottom: 8px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        li:hover {
+            background: #ffcccc;
+        }
+        /* task 28 */
+          #error {
+            color: red;
+            margin-top: 10px;
+            font-size: 18px;
+        }
+        /* task 29 */
+        .grid-container {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            grid-template-rows: 80px 1fr 60px;
+            height: 100vh;
+            grid-template-areas:
+                "header header"
+                "sidebar main"
+                "footer footer";
+        }
+
+        .header {
+            grid-area: header;
+            background: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 24px;
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            background: #f0f0f0;
+            padding: 20px;
+            font-size: 18px;
+        }
+
+        .main {
+            grid-area: main;
+            background: #ffffff;
+            padding: 20px;
+            font-size: 20px;
+        }
+
+        .footer {
+            grid-area: footer;
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 18px;
+        }
+    /* task 30*/
+    .box {
+            width: 150px;
+            height: 100px;
+            background: lightgray;
+            margin: 15px;
+            display: inline-block;
+            text-align: center;
+            line-height: 100px;
+            font-size: 20px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        /*task 31*/
+         #displayName {
+            margin-top: 20px;
+            font-size: 22px;
+            color: green;
+        }
+        /*task 33 */
+         #result {
+            margin-top: 20px;
+            font-size: 22px;
+            color: blue;
+        }
+
+        /* task 34 */
+        .modal {
+    display: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Modal Content Box */
+.modal-content {
+    background: #fff;
+    padding: 20px;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    position: relative;
+}
+
+/* Close Button */
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/*task 43 */
+.faq-item {
+            border-bottom: 1px solid #ccc;
+            padding: 15px 0;
+            cursor: pointer;
+        }
+
+        .faq-question {
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .faq-answer {
+            display: none;
+            margin-top: 10px;
+            font-size: 16px;
+            color: #333;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+    </style>
+    
+
+    
+   
+  
+
+   
+</head>
+<body>
+    <h1>Task 1:Create a webpage that displays your name and changes color when clicked.</h1>
+    <div class="container">
+    <div id="name">Sathish Kumar</div>
+    </div>
+
+    <script>
+        const nameElement = document.getElementById("name");
+
+        // Function to generate random color
+        function getRandomColor() {
+            return "#" + Math.floor(Math.random() * 16777215).toString(16);
+        }
+
+        // Change color on click
+        nameElement.addEventListener("click", function() {
+            nameElement.style.color = getRandomColor();
+        });
+    </script><hr>
+
+    <h1>Task 2:.Create two buttons and show different messages for each button click.</h1>
+    <h2>Click a Button</h2>
+
+    <button onclick="showMessage1()">Button 1</button>
+    <button onclick="showMessage2()">Button 2</button>
+
+    <div id="message"></div>
+
+    <script>
+        function showMessage1() {
+            document.getElementById("message").innerText = "You clicked Button 1!";
+        }
+
+        function showMessage2() {
+            document.getElementById("message").innerText = "You clicked Button 2!";
+        }
+    </script><hr>
+
+    <h1>Task 3:Create an input field and display its value when a button is clicked.</h1>
+    <h2>Enter Something:</h2>
+
+    <input type="text" id="userInput" placeholder="Type here...">
+    <button onclick="showValue()">Show Value</button>
+
+    <div id="output"></div>
+
+    <script>
+        function showValue() {
+            let value = document.getElementById("userInput").value;
+            document.getElementById("output").innerText = "You entered: " + value;
+        }
+    </script><hr>
+
+    <h1>Task 4:.Change the background color of a div when mouse enters it.</h1>
+     <div id="colorBox">Hover Over Me</div>
+
+    <script>
+        const box = document.getElementById("colorBox");
+
+        // Change color when mouse enters
+        box.addEventListener("mouseenter", function() {
+            box.style.backgroundColor = "#4caf50"; // green color
+        });
+
+        // Optional: revert color on mouse leave
+        box.addEventListener("mouseleave", function() {
+            box.style.backgroundColor = "lightgray";
+        });
+    </script><hr>
+
+    <h1>Task 5:Create a form with two input fields and reset the form using JavaScript.</h1>
+    <h2>Form Reset Example</h2>
+
+    <form id="myForm">
+        <input type="text" id="field1" placeholder="Enter first value"><br>
+        <input type="text" id="field2" placeholder="Enter second value"><br><br>
+    </form>
+
+    <button onclick="resetForm()">Reset Form</button>
+
+    <script>
+        function resetForm() {
+            document.getElementById("myForm").reset();
+        }
+    </script><hr>
+    <h1>Task 6:Show and hide an image using two separate buttons.</h1>
+    <h2>Show & Hide Image</h2>
+
+    <button onclick="showImage()">Show Image</button>
+    <button onclick="hideImage()">Hide Image</button>
+
+    <br><br>
+
+    <img id="myImage" src="flower.jpeg" alt="Sample Image">
+
+    <script>
+        function showImage() {
+            document.getElementById("myImage").style.display = "block";
+        }
+
+        function hideImage() {
+            document.getElementById("myImage").style.display = "none";
+        }
+    </script><hr>
+
+    <h1>Task 7:Create a paragraph and make the text bold using JavaScript.</h1>
+     <p id="myPara">This is a normal paragraph. Click the button to make it bold.</p>
+
+    <button onclick="makeBold()">Make Bold</button>
+
+    <script>
+        function makeBold() {
+            document.getElementById("myPara").style.fontWeight = "bold";
+        }
+    </script><hr>
+    <h1>Task 8:Create a simple unordered list and style it using CSS.</h1> 
+     <h2>Styled Unordered List</h2>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+    </ul>
+ 
+    <h1>Task 9:Count the number of characters typed in an input field.</h1>
+    <h2>Character Counter</h2>
+
+    <input type="text" id="textInput" placeholder="Type something..." oninput="countChars()">
+    <div id="charCount">Characters typed: 0</div>
+
+    <script>
+        function countChars() {
+            const input = document.getElementById("textInput").value;
+            const count = input.length;
+            document.getElementById("charCount").innerText = "Characters typed: " + count;
+        }
+    </script>
+    <h1>Task 10:Create a button that toggles text visibility.</h1>
+     <h2>Toggle Text Example</h2>
+
+    <button onclick="toggleText()">Show/Hide Text</button>
+
+    <p id="myText">This is the text that can be shown or hidden.</p>
+
+    <script>
+        function toggleText() {
+            const text = document.getElementById("myText");
+            if (text.style.display === "none") {
+                text.style.display = "block";
+            } else {
+                text.style.display = "none";
+            }
+        }
+    </script><hr>
+    <h1>Task 11:Change the border color of an input field on focus.</h1>
+       <h2>Focus on the Input Field</h2>
+
+    <input type="text" placeholder="Type something...">
+    <hr>
+
+    <h1>Task 12:.Display today’s day (Monday, Tuesday, etc.) using JavaScript.</h1>
+
+      <h2>What Day is Today?</h2>
+    <div id="day"></div>
+
+    <script>
+        const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+        const today = new Date();
+        const dayName = days[today.getDay()]; // getDay() returns 0-6
+        document.getElementById("day").innerText = "Today is " + dayName;
+    </script><hr>
+
+    <h1>Task 13:Create a checkbox and enable a button only when it is checked.</h1> 
+     <h2>Accept Terms to Enable Button</h2>
+
+    <label>
+        <input type="checkbox" id="agreeCheckbox" onclick="toggleButton()">
+        I agree to the terms and conditions
+    </label>
+    <br><br>
+    <button id="submitButton" disabled>Submit</button>
+
+    <script>
+        function toggleButton() {
+            const checkbox = document.getElementById("agreeCheckbox");
+            const button = document.getElementById("submitButton");
+            button.disabled = !checkbox.checked; // enable if checked, disable if not
+        }
+    </script><hr>
+
+    <h1>Task 14:Change the font family of text using JavaScript.</h1> 
+
+    <h2>Change Font Family Example</h2>
+
+    <p id="text">This text will change its font family when you click a button.</p>
+
+    <button onclick="changeFont('Georgia, serif')">Georgia</button>
+    <button onclick="changeFont('Courier New, monospace')">Courier New</button>
+    <button onclick="changeFont('Tahoma, sans-serif')">Tahoma</button>
+
+    <script>
+        function changeFont(fontName) {
+            document.getElementById("text").style.fontFamily = fontName;
+        }
+    </script><hr>
+
+    <h1>Task 15:Create a simple card layout using HTML and CSS.</h1> 
+    <div class="card">
+        <img src="flower.jpeg" alt="Card Image">
+        <h3>Card Title</h3>
+        <p>This is a simple card layout using HTML and CSS. You can add more content here.</p>
+        <button>Learn More</button>
+    </div>
+    <h1>Task 16:.Show a confirmation message before submitting a form.</h1> 
+     <h2>Form with Confirmation</h2>
+
+    <form id="myForm" onsubmit="return confirmSubmit()">
+        <input type="text" placeholder="Enter your name" required><br>
+        <input type="email" placeholder="Enter your email" required><br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        function confirmSubmit() {
+            // Show confirmation message
+            const result = confirm("Are you sure you want to submit the form?");
+            return result; // if true, form submits; if false, form is cancelled
+        }
+    </script>
+    <h1>Task 17:Change the value of one input field based on another input.</h1> 
+     <h2>Mirror Input Example</h2>
+
+    <input type="text" id="input1" placeholder="Type something..." oninput="updateInput()"><br>
+    <input type="text" id="input2" placeholder="Will update automatically" readonly>
+
+    <script>
+        function updateInput() {
+            const value1 = document.getElementById("input1").value;
+            document.getElementById("input2").value = value1; // Set value of second input
+        }
+    </script><hr>
+
+    <h1>Task 18:.Create a button that clears the content of a paragraph.</h1> 
+    <h2>Clear Paragraph Example</h2>
+
+    <p id="myParagraph">This is some text in the paragraph. Click the button to clear it.</p>
+
+    <button onclick="clearParagraph()">Clear Text</button>
+
+    <script>
+        function clearParagraph() {
+            document.getElementById("myParagraph").innerText = "";
+        }
+    </script><hr>
+    <h1>Task 19:.Display even or odd based on a number entered by the user.</h1> 
+    <h2>Even or Odd Checker</h2>
+
+    <input type="number" id="numberInput" placeholder="Enter a number">
+    <button onclick="checkEvenOdd()">Check</button>
+
+    <div id="result"></div>
+
+    <script>
+        function checkEvenOdd() {
+            const num = parseInt(document.getElementById("numberInput").value);
+            
+            if (isNaN(num)) {
+                document.getElementById("result").innerText = "Please enter a valid number.";
+            } else if (num % 2 === 0) {
+                document.getElementById("result").innerText = num + " is Even.";
+            } else {
+                document.getElementById("result").innerText = num + " is Odd.";
+            }
+        }
+    </script><hr>
+
+    <h1>Task 20:.Create a dropdown menu and change page background based on selection.</h1> 
+      <h2>Change Background Color</h2>
+
+    <label for="colorSelect">Choose a color:</label>
+    <select id="colorSelect" onchange="changeBackground()">
+        <option value="">--Select Color--</option>
+        <option value="lightblue">Light Blue</option>
+        <option value="lightgreen">Light Green</option>
+        <option value="lightpink">Light Pink</option>
+        <option value="lightyellow">Light Yellow</option>
+        <option value="lightgray">Light Gray</option>
+    </select>
+
+    <script>
+        function changeBackground() {
+            const color = document.getElementById("colorSelect").value;
+            if (color) {
+                document.body.style.backgroundColor = color;
+            }
+        }
+    </script><hr>
+
+    <h1>Task 21:Print the length of a string entered by the user.</h1>
+    <h2>String Length Calculator</h2>
+
+    <input type="text" id="userInput" placeholder="Type something...">
+    <button onclick="showLength()">Show Length</button>
+
+    <p id="result"></p>
+
+    <script>
+        function showLength() {
+            let text = document.getElementById("userInput").value;
+            let length = text.length;
+
+            document.getElementById("result").innerText =
+                "Length of the entered string: " + length;
+        }
+    </script><hr>
+
+    <h1>Task 22:Create a submit button that is disabled by default.</h1>
+    <h2>Submit Button Disabled by Default</h2>
+
+    <input type="text" id="textInput" placeholder="Type something..." oninput="enableButton()">
+
+    <br><br>
+
+    <button id="submitBtn" disabled>Submit</button>
+
+    <script>
+        function enableButton() {
+            const inputValue = document.getElementById("textInput").value;
+            const btn = document.getElementById("submitBtn");
+
+            btn.disabled = inputValue.trim() === "";
+        }
+    </script><hr>
+
+    <h1>Task 23:Add multiple CSS classes to an element using JavaScript.</h1>
+     <h2>Add Multiple CSS Classes Using JavaScript</h2>
+
+    <div id="myBox" class="box">My Box</div>
+
+    <button onclick="addClasses()">Add Classes</button>
+
+    <script>
+        function addClasses() {
+            const box = document.getElementById("myBox");
+
+            // Add multiple classes at once
+            box.classList.add("rounded", "shadow", "color");
+        }
+    </script><hr>
+
+    <h1>Task 24:Create a simple footer using HTML and CSS.</h1>
+     <h2 style="text-align:center; margin-top: 40px;">Simple Footer Example</h2>
+    <p style="text-align:center;">Scroll down to see the footer stay at the bottom.</p>
+
+    <div class="footer">
+        <p>© 2025 Your Website. All Rights Reserved.</p>
+        <p><a href="#">Privacy Policy</a> | <a href="#">Contact</a></p>
+    </div>
+
+    <h1>Task 25:Display a message when the page finishes loading.</h1>
+    <h2>Page Load Example</h2>
+    <p id="message"></p>
+
+    <script>
+        window.onload = function () {
+            document.getElementById("message").innerText = "Page has finished loading!";
+        };
+    </script><hr>
+
+    <h1>Task 26:Validate a form to allow only numbers in an input field.</h1>
+     <h2>Allow Only Numbers in Input Field</h2>
+
+    <form onsubmit="return validateNumber()">
+        <input type="text" id="numInput" placeholder="Enter numbers only">
+        <br>
+        <button type="submit">Submit</button>
+        <p id="error"></p>
+    </form>
+
+    <script>
+        function validateNumber() {
+            const value = document.getElementById("numInput").value;
+
+            // Check if the input contains only digits
+            if (!/^\d+$/.test(value)) {
+                document.getElementById("error").innerText = "Please enter numbers only!";
+                return false; // prevent form submission
+            }
+
+            document.getElementById("error").innerText = "";
+            alert("Form submitted successfully!");
+            return true;
+        }
+    </script><hr>
+
+    <h1>Task 27:Create a list and remove an item when it is clicked.</h1>
+    <h2>Click a List Item to Remove It</h2>
+
+    <ul id="myList">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+        <li>Item 4</li>
+    </ul>
+
+    <script>
+        const list = document.getElementById("myList");
+
+        list.addEventListener("click", function(event) {
+            if (event.target.tagName === "LI") {
+                event.target.remove(); // remove clicked item
+            }
+        });
+    </script><hr>
+
+    <h1>Task 28:.Display an error message if password is less than 8 characters.</h1>
+    <h2>Password Validation</h2>
+
+    <input type="password" id="password" placeholder="Enter password">
+    <br>
+    <button onclick="validatePassword()">Submit</button>
+
+    <p id="error"></p>
+
+    <script>
+        function validatePassword() {
+            const pass = document.getElementById("password").value;
+
+            if (pass.length < 8) {
+                document.getElementById("error").innerText =
+                    "Error: Password must be at least 8 characters!";
+            } else {
+                document.getElementById("error").innerText = "";
+                alert("Password accepted!");
+            }
+        }
+    </script><hr>
+
+    <h1>Task 29:Create a layout using CSS Grid.</h1>
+    <div class="grid-container">
+        <div class="header">Header</div>
+        <div class="sidebar">Sidebar</div>
+        <div class="main">Main Content</div>
+        <div class="footer">Footer</div>
+    </div>
+
+    <h1>Task 30:Change multiple elements styles using a single JavaScript function.</h1>
+    <h2 style="text-align:center;">Change Multiple Elements Styles</h2>
+
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+    <br><br>
+
+    <button onclick="changeStyles()">Change Styles</button>
+
+    <script>
+        function changeStyles() {
+            const boxes = document.querySelectorAll(".box");
+
+            boxes.forEach(box => {
+                box.style.backgroundColor = "lightblue";
+                box.style.color = "darkblue";
+                box.style.border = "2px solid blue";
+                box.style.transform = "scale(1.1)";
+            });
+        }
+    </script><hr>
+
+    <h1>Task 31:Store a username in localStorage and display it on page load.</h1>
+     <h2>Save Username in localStorage</h2>
+
+    <input type="text" id="username" placeholder="Enter username">
+    <button onclick="saveName()">Save</button>
+
+    <p id="displayName"></p>
+
+    <script>
+        // Display stored name on page load
+        window.onload = function () {
+            let storedName = localStorage.getItem("username");
+
+            if (storedName) {
+                document.getElementById("displayName").innerText =
+                    "Welcome back, " + storedName + "!";
+            }
+        };
+
+        // Save username to localStorage
+        function saveName() {
+            let name = document.getElementById("username").value;
+
+            if (name.trim() !== "") {
+                localStorage.setItem("username", name);
+                document.getElementById("displayName").innerText =
+                    "Welcome, " + name + "!";
+            }
+        }
+    </script><hr>
+
+
+    <h1>Task 32:Disable right-click on a webpage using JavaScript.</h1>
+    <h2>Right-click is disabled on this page</h2>
+
+    <script>
+        // Disable right-click
+        document.addEventListener("contextmenu", function(event) {
+            event.preventDefault();
+            alert("Right-click is disabled!");
+        });
+    </script><hr>
+
+
+    <h1>Task 33:.Count vowels in a text entered by the user.</h1> 
+       <h2>Vowel Counter</h2>
+
+    <textarea id="textInput" rows="4" placeholder="Type your text..."></textarea>
+    <br>
+    <button onclick="countVowels()">Count Vowels</button>
+
+    <p id="result"></p>
+
+    <script>
+        function countVowels() {
+            let text = document.getElementById("textInput").value.toLowerCase();
+            let vowels = text.match(/[aeiou]/g); // find vowels
+            let count = vowels ? vowels.length : 0;
+
+            document.getElementById("result").innerText =
+                "Total vowels: " + count;
+        }
+    </script><hr>
+
+    <h1>Task 34:Create a simple modal box using HTML, CSS, and JavaScript.</h1>
+    <button id="openModal">Open Modal</button>
+
+<!-- Modal Overlay -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Modal Box</h2>
+        <p>This is a simple modal popup.</p>
+    </div>
+</div>
+
+<script>
+    let modal = document.getElementById("modal");
+let openBtn = document.getElementById("openModal");
+let closeBtn = document.querySelector(".close");
+
+// Open modal
+openBtn.onclick = function() {
+    modal.style.display = "flex";
+}
+
+// Close modal
+closeBtn.onclick = function() {
+    modal.style.display = "none";
+}
+
+// Close when clicking outside modal box
+window.onclick = function(event) {
+    if (event.target === modal) {
+        modal.style.display = "none";
+    }
+}
+
+</script>
+    <h1>Task 35:Sort a list of numbers entered by the user.</h1> 
+    <h2>Sort Numbers</h2>
+
+<input type="text" id="numbers" placeholder="Enter numbers separated by commas">
+<button onclick="sortNumbers()">Sort</button>
+
+<p id="result"></p>
+
+<script>
+    function sortNumbers() {
+    let input = document.getElementById("numbers").value;
+
+    // Convert string to array of numbers
+    let numArray = input.split(",").map(Number);
+
+    // Sort numbers in ascending order
+    numArray.sort(function(a, b) {
+        return a - b;
+    });
+
+    document.getElementById("result").innerText =
+        "Sorted Numbers: " + numArray.join(", ");
+}
+</script><hr>
+
+
+    <h1>Task 36:.Change an image source based on dropdown selection.</h1> 
+    <h2>Select an Image</h2>
+
+<select id="imageSelect" onchange="changeImage()">
+    <option value="">-- Choose an Image --</option>
+    <option value="https://via.placeholder.com/250/00ff00">Red Image</option>
+    <option value="https://via.placeholder.com/250/00ff00">Green Image</option>
+    <option value="https://via.placeholder.com/250/0000ff">Blue Image</option>
+</select>
+
+<br><br>
+
+<img id="displayImg" src="" alt="Image will appear here">
+
+<script>
+function changeImage() {
+    let imgSrc = document.getElementById("imageSelect").value;
+    document.getElementById("displayImg").src = imgSrc;
+}
+</script>
+    <h1>Task 37:.Highlight the active menu item using JavaScript.</h1>
+    <h2>Menu</h2>
+
+<ul id="menu">
+    <li class="menu-item">Home</li>
+    <li class="menu-item">About</li>
+    <li class="menu-item">Services</li>
+    <li class="menu-item">Contact</li>
+</ul>
+
+<script>
+    const items = document.querySelectorAll(".menu-item");
+
+    items.forEach(item => {
+        item.addEventListener("click", function() {
+
+            // Remove active from all items
+            items.forEach(i => i.classList.remove("active"));
+
+            // Add active to clicked item
+            this.classList.add("active");
+        });
+    });
+</script><hr>
+
+    <h1>Task 38:Validate that two password fields match.</h1>
+    <h2>Password Match Check</h2>
+
+<input type="password" id="pass1" placeholder="Enter Password"><br><br>
+<input type="password" id="pass2" placeholder="Confirm Password"><br><br>
+
+<button onclick="validatePassword()">Submit</button>
+
+<p id="message"></p>
+
+<script>
+function validatePassword() {
+    let p1 = document.getElementById("pass1").value;
+    let p2 = document.getElementById("pass2").value;
+
+    if (p1 === "" || p2 === "") {
+        document.getElementById("message").innerText = "Please fill both fields.";
+        document.getElementById("message").style.color = "red";
+        return;
+    }
+
+    if (p1 === p2) {
+        document.getElementById("message").innerText = "Passwords match!";
+        document.getElementById("message").style.color = "green";
+    } else {
+        document.getElementById("message").innerText = "Passwords do NOT match!";
+        document.getElementById("message").style.color = "red";
+    }
+}
+</script><hr>
+
+    <h1>Task 39:Display a warning message when input length exceeds a limit.</h1>
+    <h2>Input Length Check</h2>
+
+<input type="text" id="textInput" placeholder="Type something..." oninput="checkLength()">
+
+<p id="warning" style="color:red; display:none;">
+    ⚠️ Maximum 20 characters allowed!
+</p>
+
+<script>
+function checkLength() {
+    let input = document.getElementById("textInput").value;
+    let warning = document.getElementById("warning");
+
+    if (input.length > 20) {
+        warning.style.display = "block";
+    } else {
+        warning.style.display = "none";
+    }
+}
+</script><hr>
+
+    <h1>Task 40:Create a button that scrolls the page to a specific section.</h1>
+    <h2>Scroll Example</h2>
+
+<button onclick="scrollToSection()">Go to Section 3</button>
+
+<section>Section 1</section>
+<section>Section 2</section>
+<section id="target">🎯 Section 3 (Target)</section>
+<section>Section 4</section>
+
+<script>
+function scrollToSection() {
+    document.getElementById("target").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+</script><hr>
+
+<h1>Task 41:Create a form and log all input values to the console on submit.</h1>
+<h2>Form Example</h2>
+
+<form id="myForm">
+    <input type="text" name="username" placeholder="Username">
+    <input type="email" name="email" placeholder="Email">
+    <input type="password" name="password" placeholder="Password">
+    <select name="gender">
+        <option value="">Select Gender</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+    </select>
+    <textarea name="message" placeholder="Enter your message"></textarea>
+    <button type="submit">Submit</button>
+</form>
+
+<script>
+document.getElementById("myForm").addEventListener("submit", function(event) {
+    event.preventDefault(); // Prevent actual form submission
+
+    const formData = new FormData(this);
+
+    console.log("Form Input Values:");
+    for (let [name, value] of formData.entries()) {
+        console.log(`${name}: ${value}`);
+    }
+});
+</script><hr>
+
+<h1>Task 42:Toggle between two text values on button click.</h1>
+<h2>Toggle Text Example</h2>
+
+<button onclick="toggleText()">Toggle Text</button>
+
+<p id="toggleText">Hello</p>
+
+<script>
+function toggleText() {
+    const textElement = document.getElementById("toggleText");
+    
+    if (textElement.innerText === "Hello") {
+        textElement.innerText = "Goodbye";
+    } else {
+        textElement.innerText = "Hello";
+    }
+}
+</script><hr>
+
+<h1>Task 43:Create a simple FAQ section with show/hide answers.</h1>
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+    <div class="faq-question">What is JavaScript?</div>
+    <div class="faq-answer">JavaScript is a programming language used to make web pages interactive.</div>
+</div>
+
+<div class="faq-item">
+    <div class="faq-question">What is HTML?</div>
+    <div class="faq-answer">HTML stands for HyperText Markup Language and is used to structure web content.</div>
+</div>
+
+<div class="faq-item">
+    <div class="faq-question">What is CSS?</div>
+    <div class="faq-answer">CSS stands for Cascading Style Sheets and is used to style HTML elements.</div>
+</div>
+
+<script>
+const faqItems = document.querySelectorAll(".faq-item");
+
+faqItems.forEach(item => {
+    item.addEventListener("click", () => {
+        item.classList.toggle("active");
+    });
+});
+</script><hr>
+
+<h1>Task 44:.Display a message when the user copies text from the page.</h1>
+<h2>Copy Event Example</h2>
+
+<p>
+    Try selecting this text and pressing <strong>Ctrl+C</strong> (or Command+C on Mac) to copy.
+</p>
+
+<p id="message"></p>
+
+<script>
+document.addEventListener("copy", function() {
+    const msg = document.getElementById("message");
+    msg.innerText = "Text copied to clipboard!";
+    
+    // Optional: remove the message after 3 seconds
+    setTimeout(() => {
+        msg.innerText = "";
+    }, 3000);
+});
+</script>
+<hr>
+
+<h1>Task 45:Convert text entered by the user to uppercase using JavaScript.</h1>
+<h2>Convert Text to Uppercase</h2>
+
+<input type="text" id="userText" placeholder="Type something...">
+<button onclick="toUppercase()">Convert</button>
+
+<p id="result"></p>
+
+<script>
+function toUppercase() {
+    const text = document.getElementById("userText").value;
+    const upperText = text.toUpperCase();
+    document.getElementById("result").innerText = upperText;
+}
+</script><hr>
+
+<h1>Task 46:.Count the number of words in a textarea.</h1>
+<h2>Word Counter</h2>
+
+<textarea id="textArea" placeholder="Type or paste your text here..."></textarea><br>
+<button onclick="countWords()">Count Words</button>
+
+<p id="result"></p>
+
+<script>
+function countWords() {
+    const text = document.getElementById("textArea").value.trim();
+
+    // Check if text is empty
+    if (text === "") {
+        document.getElementById("result").innerText = "Word count: 0";
+        return;
+    }
+
+    // Split by spaces and filter out empty strings
+    const words = text.split(/\s+/);
+    document.getElementById("result").innerText = "Word count: " + words.length;
+}
+</script><hr>
+<h1>Task 47:Disable all input fields using a single button.</h1>
+<h2>Disable All Input Fields</h2>
+
+<input type="text" placeholder="Text Input">
+<input type="email" placeholder="Email Input">
+<input type="password" placeholder="Password Input">
+<textarea placeholder="Textarea"></textarea>
+<select>
+    <option value="">Select Option</option>
+    <option value="1">Option 1</option>
+    <option value="2">Option 2</option>
+</select>
+
+<button onclick="disableAll()">Disable All</button>
+
+<script>
+function disableAll() {
+    const inputs = document.querySelectorAll("input, textarea, select");
+    inputs.forEach(element => element.disabled = true);
+}
+</script><hr>
+
+<h1>Task 48:Create a basic page layout using header, section, and footer tags.</h1>
+<header>
+        <h1>My Website</h1>
+        <p>Header Section</p>
+    </header>
+
+    <section>
+        <h2>Welcome to My Page</h2>
+        <p>This is the main content area.</p>
+    </section>
+
+    <footer>
+        <p>© 2026 My Website. All Rights Reserved.</p>
+    </footer>
+
+<h1>Task 49:Display a success message after form submission without page reload.</h1>
+<h2>Submit the Form</h2>
+
+<form id="myForm">
+    <input type="text" name="username" placeholder="Enter username" required><br>
+    <input type="email" name="email" placeholder="Enter email" required><br>
+    <button type="submit">Submit</button>
+</form>
+
+<p id="message"></p>
+
+<script>
+document.getElementById("myForm").addEventListener("submit", function(event) {
+    event.preventDefault(); // Prevent page reload
+
+    // Display success message
+    document.getElementById("message").innerText = "✅ Form submitted successfully!";
+
+    // Optionally, reset the form
+    this.reset();
+});
+</script><hr>
+
+<h1>Task 50:Change the page title dynamically using JavaScript.</h1>
+<h2>Change Page Title</h2>
+
+<input type="text" id="newTitle" placeholder="Enter new title">
+<button onclick="changeTitle()">Change Title</button>
+
+<script>
+function changeTitle() {
+    const title = document.getElementById("newTitle").value;
+    if (title.trim() !== "") {
+        document.title = title; // Change page title
+        alert("Page title changed to: " + title);
+    } else {
+        alert("Please enter a title!");
+    }
+}
+</script><hr>
+
+
+    
+
+         
+
+
+
+</body>
+</html>
